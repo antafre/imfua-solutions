@@ -1,0 +1,54 @@
+Unable to find image 'portainer/portainer-ce:latest' locally
+latest: Pulling from portainer/portainer-ce
+4f4fb700ef54: Pulling fs layer
+28814c6ec1c1: Pulling fs layer
+e0b5f6930e63: Pulling fs layer
+e9fa85c05144: Pulling fs layer
+782f17729860: Pulling fs layer
+24c6a8869d7f: Pulling fs layer
+a4ba297a9188: Pulling fs layer
+4f4fb700ef54: Already exists
+782f17729860: Download complete
+28814c6ec1c1: Download complete
+a4ba297a9188: Download complete
+44136fa355b3: Download complete
+6ed0316f20f4: Download complete
+e0b5f6930e63: Download complete
+e0b5f6930e63: Pull complete
+782f17729860: Pull complete
+28814c6ec1c1: Pull complete
+02b655920619: Download complete
+24c6a8869d7f: Download complete
+24c6a8869d7f: Pull complete
+e9fa85c05144: Download complete
+4f4fb700ef54: Pull complete
+a4ba297a9188: Pull complete
+e9fa85c05144: Pull complete
+Digest: sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f
+Status: Downloaded newer image for portainer/portainer-ce:latest
+02e9fe9416fdc924acc9b330c1fc4e7c9b9b998d30ee96528572fb5f88982797
+CONTAINER ID   IMAGE                           COMMAND        CREATED         STATUS         PORTS                                                             NAMES
+02e9fe9416fd   portainer/portainer-ce:latest   "/portainer"   6 seconds ago   Up 5 seconds   8000/tcp, 9443/tcp, 0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp   portainer
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Cache-Control: max-age=31536000
+Content-Length: 14159
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: http:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: text/html; charset=utf-8
+Last-Modified: Thu, 17 Dec 2026 02:16:58 GMT
+Permissions-Policy: accelerometer=(),ambient-light-sensor=(),attribution-reporting=(),autoplay=(),battery=(),browsing-topics=(),camera=(),captured-surface-control=(),ch-device-memory=(),ch-downlink=(),ch-dpr=(),ch-ect=(),ch-prefers-color-scheme=(),ch-prefers-reduced-motion=(),ch-prefers-reduced-transparency=(),ch-rtt=(),ch-save-data=(),ch-ua=(),ch-ua-arch=(),ch-ua-bitness=(),ch-ua-form-factors=(),ch-ua-full-version=(),ch-ua-full-version-list=(),ch-ua-mobile=(),ch-ua-model=(),ch-ua-platform=(),ch-ua-platform-version=(),ch-ua-wow64=(),ch-viewport-height=(),ch-viewport-width=(),ch-width=(),compute-pressure=(),conversion-measurement=(),cross-origin-isolated=(),deferred-fetch=(),deferred-fetch-minimal=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),focus-without-user-activation=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),interest-cohort=(),join-ad-interest-group=(),keyboard-map=(),language-detector=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),navigation-override=(),otp-credentials=(),payment=(),picture-in-picture=(),private-aggregation=(),private-state-token-issuance=(),private-state-token-redemption=(),publickey-credentials-create=(),publickey-credentials-get=(),rewriter=(),run-ad-auction=(),screen-wake-lock=(),serial=(),shared-storage=(),shared-storage-select-url=(),speaker-selection=(),storage-access=(),summarizer=(),sync-script=(),sync-xhr=(),translator=(),trust-token-redemption=(),unload=(),usb=(),vertical-scroll=(),web-share=(),window-management=(),window-placement=(),writer=(),xr-spatial-tracking=()
+Referrer-Policy: strict-origin-when-cross-origin
+Vary: Accept-Encoding
+Start with --no-setup-token to disable.
+
+========================== |
+[90m2026/12/20 01:06AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/chisel/service.go:231[0m[36m >[0m generated a new Chisel private key file | [36mprivate-key=[0m/data/chisel/private-key.pem
+2026/12/20 01:06:22 server: Reverse tunnelling enabled
+2026/12/20 01:06:22 server: Fingerprint 45mtymY8KD7hdBWlytpy0VNz9Jia7blaPZtNEKPmzDY=
+2026/12/20 01:06:22 server: Listening on http://0.0.0.0:8000
+[90m2026/12/20 01:06AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/cmd/portainer/main.go:705[0m[36m >[0m starting Portainer | [36mbuild_number=[0m45 [36mgo_version=[0mgo1.26.12 [36mimage_tag=[0m2.45.6-linux-amd64 [36mnodejs_version=[0mv22.23.5 [36mpnpm_version=[0m10.27.0 [36mversion=[0m2.45.6 [36mwebpack_version=[0m5.107.2
+[90m2026/12/20 01:06AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/http/server.go:373[0m[36m >[0m starting HTTPS server | [36mbind_address=[0m:9443
+[90m2026/12/20 01:06AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/http/server.go:357[0m[36m >[0m starting HTTP server | [36mbind_address=[0m:9000
+portainer
+portainer
+portainer_data

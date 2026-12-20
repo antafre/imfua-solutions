@@ -1,0 +1,56 @@
+Unable to find image 'atlassian/jira-software:latest' locally
+latest: Pulling from atlassian/jira-software
+23794c9d0501: Pulling fs layer
+42ebc03e15dd: Pulling fs layer
+bc142a76b3d2: Pulling fs layer
+93d559abdb4c: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+0adc96aa7c5f: Pulling fs layer
+75bcdfd6be30: Pulling fs layer
+18bd50d209ae: Pulling fs layer
+39d9935dc511: Pulling fs layer
+9de57b6ecf57: Pulling fs layer
+973cd1c1109b: Pulling fs layer
+f26224b0855c: Pulling fs layer
+7c4033c1c047: Pulling fs layer
+a16850beb502: Pulling fs layer
+d3be6321b02d: Pulling fs layer
+8f57b9e18f3e: Pulling fs layer
+095035023219: Pulling fs layer
+e46b2d8a5a6d: Pulling fs layer
+133191d28ced: Pulling fs layer
+4f4fb700ef54: Already exists
+42ebc03e15dd: Download complete
+18bd50d209ae: Download complete
+75bcdfd6be30: Download complete
+a16850beb502: Download complete
+39d9935dc511: Download complete
+f26224b0855c: Download complete
+7c4033c1c047: Download complete
+8f57b9e18f3e: Download complete
+bc142a76b3d2: Download complete
+d3be6321b02d: Download complete
+0adc96aa7c5f: Download complete
+e46b2d8a5a6d: Download complete
+133191d28ced: Download complete
+23794c9d0501: Download complete
+44136fa355b3: Already exists
+e8459c2b1448: Download complete
+d739869a2545: Download complete
+93d559abdb4c: Download complete
+9de57b6ecf57: Download complete
+973cd1c1109b: Download complete
+973cd1c1109b: Pull complete
+23794c9d0501: Pull complete
+4f4fb700ef54: Pull complete
+42ebc03e15dd: Pull complete
+18bd50d209ae: Pull complete
+39d9935dc511: Pull complete
+7c4033c1c047: Pull complete
+0adc96aa7c5f: Pull complete
+93d559abdb4c: Pull complete
+9de57b6ecf57: Pull complete
+a16850beb502: Pull complete
+f26224b0855c: Pull complete
+8f57b9e18f3e: Pull complete
+d3be6321b02d: Pull complete

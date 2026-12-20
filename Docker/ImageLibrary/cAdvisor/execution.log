@@ -1,0 +1,38 @@
+Unable to find image 'gcr.io/cadvisor/cadvisor:latest' locally
+latest: Pulling from cadvisor/cadvisor
+a43bbcd1f22f: Pulling fs layer
+6bb0a7054e37: Pulling fs layer
+14aa4adae9ac: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+2d35ebdb57d9: Pulling fs layer
+4f4fb700ef54: Already exists
+2d35ebdb57d9: Download complete
+2d35ebdb57d9: Pull complete
+14aa4adae9ac: Download complete
+6bb0a7054e37: Download complete
+6bb0a7054e37: Pull complete
+4f4fb700ef54: Pull complete
+14aa4adae9ac: Pull complete
+a43bbcd1f22f: Download complete
+a43bbcd1f22f: Pull complete
+Digest: sha256:3de2bd5203120b866d74a9b283b2ffb8ec382fbf9dc321814700c6ea6f44ec57
+Status: Downloaded newer image for gcr.io/cadvisor/cadvisor:latest
+c9fb35c75a26a7d3b18d96fbd4f92bb52c7cf3874585f2f3b9c07e16010ee70d
+CONTAINER ID   IMAGE                             COMMAND                  CREATED         STATUS                            PORTS                                         NAMES
+c9fb35c75a26   gcr.io/cadvisor/cadvisor:latest   "/usr/bin/cadvisor -…"   5 seconds ago   Up 5 seconds (health: starting)   0.0.0.0:8086->8080/tcp, [::]:8086->8080/tcp   cadvisor
+HTTP/1.1 307 Temporary Redirect
+Content-Type: text/html; charset=utf-8
+Location: /containers/
+Date: Sun, 20 Dec 2026 01:07:09 GMT
+
+I1220 01:07:04.630240       1 factory.go:222] Registration of the systemd container factory successfully
+I1220 01:07:04.630311       1 factory.go:220] Registration of the crio container factory failed: Get "http://%2Fvar%2Frun%2Fcrio%2Fcrio.sock/info": dial unix /var/run/crio/crio.sock: connect: no such file or directory
+I1220 01:07:04.630713       1 factory.go:148] Registering containerd factory
+I1220 01:07:04.630736       1 factory.go:222] Registration of the containerd container factory successfully
+I1220 01:07:04.630772       1 factory.go:105] Registering Raw factory
+I1220 01:07:04.630790       1 manager.go:1211] Started watching for new ooms in manager
+W1220 01:07:04.630803       1 manager.go:338] Could not configure a source for OOM detection, disabling OOM events: open /dev/kmsg: no such file or directory
+I1220 01:07:04.631283       1 manager.go:351] Starting recovery of all containers
+I1220 01:07:04.651382       1 manager.go:356] Recovery completed
+I1220 01:07:04.653979       1 cadvisor.go:179] Starting cAdvisor version: v0.55.1-f5bec374 on port 8080
+cadvisor

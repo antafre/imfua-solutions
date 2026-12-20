@@ -1,0 +1,117 @@
+Unable to find image 'ghcr.io/libredb/libredb-studio:latest' locally
+latest: Pulling from libredb/libredb-studio
+fc475c29db56: Pulling fs layer
+d36b69f00269: Pulling fs layer
+a8c0c5a6d0fa: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+98bbea3ad597: Pulling fs layer
+6b5548b10621: Pulling fs layer
+85b22c19d5ef: Pulling fs layer
+d13c958e5d2c: Pulling fs layer
+54d95a2161f6: Pulling fs layer
+3e7327f5d5a7: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+ec5e79d74367: Pulling fs layer
+40748add9f4f: Pulling fs layer
+f13a6bcd4f34: Pulling fs layer
+b2f2e3d5053e: Pulling fs layer
+833584bd1e8a: Pulling fs layer
+2042d8cbd681: Pulling fs layer
+4968c692ac5f: Pulling fs layer
+e04e393565fa: Pulling fs layer
+b1274ce2d5bc: Pulling fs layer
+e98fb2cfe5eb: Pulling fs layer
+9e99481bcdc7: Pulling fs layer
+dbea8025a62d: Pulling fs layer
+67d322ec8fb2: Pulling fs layer
+8b630b1f2a3e: Pulling fs layer
+859447ac8bc0: Pulling fs layer
+4f4fb700ef54: Already exists
+44136fa355b3: Already exists
+da3424a9115d: Download complete
+a8c0c5a6d0fa: Download complete
+d36b69f00269: Download complete
+d13c958e5d2c: Download complete
+833584bd1e8a: Download complete
+85b22c19d5ef: Download complete
+b2f2e3d5053e: Download complete
+b1274ce2d5bc: Download complete
+9e99481bcdc7: Download complete
+859447ac8bc0: Download complete
+8b630b1f2a3e: Download complete
+54d95a2161f6: Download complete
+4968c692ac5f: Download complete
+ec5e79d74367: Download complete
+67d322ec8fb2: Download complete
+2042d8cbd681: Download complete
+f13a6bcd4f34: Download complete
+e04e393565fa: Download complete
+3e7327f5d5a7: Download complete
+dbea8025a62d: Download complete
+fc475c29db56: Download complete
+6b5548b10621: Download complete
+40748add9f4f: Download complete
+a8c0c5a6d0fa: Pull complete
+40748add9f4f: Pull complete
+d13c958e5d2c: Pull complete
+859447ac8bc0: Pull complete
+fc475c29db56: Pull complete
+85b22c19d5ef: Pull complete
+dbea8025a62d: Pull complete
+3e7327f5d5a7: Pull complete
+6b5548b10621: Pull complete
+8b630b1f2a3e: Pull complete
+4968c692ac5f: Pull complete
+f13a6bcd4f34: Pull complete
+e98fb2cfe5eb: Download complete
+4f4fb700ef54: Pull complete
+e98fb2cfe5eb: Pull complete
+98bbea3ad597: Download complete
+54d95a2161f6: Pull complete
+98bbea3ad597: Pull complete
+833584bd1e8a: Pull complete
+b2f2e3d5053e: Pull complete
+b1274ce2d5bc: Pull complete
+9e99481bcdc7: Pull complete
+67d322ec8fb2: Pull complete
+2042d8cbd681: Pull complete
+d36b69f00269: Pull complete
+ec5e79d74367: Pull complete
+e04e393565fa: Pull complete
+Digest: sha256:1f73c4234fe9c06ccf1c51fd0b0a28de53741b83b770ad01a9c48651e9b4a1ad
+Status: Downloaded newer image for ghcr.io/libredb/libredb-studio:latest
+f9b8546921aa941e0a380d4cddc47d8c1ee39b5010d8af5ee7bf6f247fc07be0
+CONTAINER ID   IMAGE                                   COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+f9b8546921aa   ghcr.io/libredb/libredb-studio:latest   "docker-entrypoint.s…"   9 seconds ago   Up 8 seconds   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   libredb-studio
+HTTP/1.1 307 Temporary Redirect
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-security-policy: default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:
+cross-origin-opener-policy: same-origin
+location: /login
+permissions-policy: accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()
+referrer-policy: same-origin
+strict-transport-security: max-age=15552000
+Date: Sun, 20 Dec 2026 01:11:47 GMT
+[INFO ] [2026-12-20T01:11:40.665Z] {route=provider-boot, package=@libredb/provider-prometheus 0.1.3, engines=prometheus, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.665Z] {route=provider-boot, package=@libredb/provider-qdrant 0.1.3, engines=qdrant, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.665Z] {route=provider-boot, package=@libredb/provider-rabbitmq 0.1.3, engines=rabbitmq, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.666Z] {route=provider-boot, package=@libredb/provider-redis 0.1.4, engines=redis, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.666Z] {route=provider-boot, package=@libredb/provider-s3 0.1.4, engines=s3, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.667Z] {route=provider-boot, package=@libredb/provider-snmp 0.1.3, engines=snmp, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.667Z] {route=provider-boot, package=@libredb/provider-snowflake 0.2.2, engines=snowflake, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.668Z] {route=provider-boot, package=@libredb/provider-spark 0.1.3, engines=spark, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.669Z] {route=provider-boot, package=@libredb/provider-sparkplug 0.1.4, engines=sparkplug, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.670Z] {route=provider-boot, package=@libredb/provider-sqlite 0.1.3, engines=sqlite, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.670Z] {route=provider-boot, package=@libredb/provider-trino 0.1.3, engines=trino, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-20T01:11:40.670Z] {route=provider-boot, package=@libredb/provider-weaviate 0.1.3, engines=weaviate, directory=bundled, source=local} A provider package was admitted
+
+LibreDB Studio 2.4.0  ->  http://[::1]:3000
+
+  Star the project if it helps you:
+  https://github.com/libredb/libredb-studio
+
+[INFO ] [2026-12-20T01:11:40.959Z] {route=instrumentation, seedId=libredb-embedded-sample, target=data/sample.libredb, durationMs=235} Embedded sample copied
+[INFO ] [2026-12-20T01:11:40.961Z] {route=instrumentation, seedId=sqlite-embedded-sample, target=data/sample-employees.db, durationMs=237} Embedded sample copied
+libredb-studio
+libredb-studio
