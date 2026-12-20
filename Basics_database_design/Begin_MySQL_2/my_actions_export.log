@@ -1,0 +1,40 @@
+2026-12-20 00:51:41.973777	Query	select @@version_comment limit 1
+2026-12-20 00:51:41.973967	Query	-- enable autocommit explicitly (in case it was disabled globally)
+2026-12-20 00:51:41.974088	Query	SET autocommit = 1
+2026-12-20 00:51:41.974146	Query	-- What's done in this file shouldn't be replicated
+2026-12-20 00:51:41.974198	Query	--  or products like mysql-fabric won't work
+2026-12-20 00:51:41.974260	Query	SET @@SESSION.SQL_LOG_BIN=0
+2026-12-20 00:51:41.974322	Query	ALTER USER 'root'@'localhost' IDENTIFIED BY <secret>
+2026-12-20 00:51:41.977697	Query	GRANT ALL ON *.* TO 'root'@'localhost' WITH GRANT OPTION
+2026-12-20 00:51:41.977875	Query	FLUSH PRIVILEGES
+2026-12-20 00:51:41.978268	Query	CREATE USER 'root'@'%' IDENTIFIED BY <secret>
+2026-12-20 00:51:41.982426	Query	GRANT ALL ON *.* TO 'root'@'%' WITH GRANT OPTION
+2026-12-20 00:51:41.984629	Query	DROP DATABASE IF EXISTS test
+2026-12-20 00:51:41.986745	Query	SELECT DATABASE()
+2026-12-20 00:51:41.995062	Query	SELECT @@datadir, @@pid_file
+2026-12-20 00:51:41.995140	Query	shutdown
+2026-12-20 00:51:41.995171	Query	
+2026-12-20 00:51:45.758257	Query	select @@version_comment limit 1
+2026-12-20 00:51:45.758404	Query	SELECT 1
+2026-12-20 00:51:45.817528	Query	select @@version_comment limit 1
+2026-12-20 00:51:45.817656	Query	SET GLOBAL general_log = 'ON'
+2026-12-20 00:51:45.817722	Query	SET GLOBAL log_output = 'TABLE'
+2026-12-20 00:51:45.817804	Query	SHOW VARIABLES LIKE 'general_log%'
+2026-12-20 00:51:45.820822	Query	SHOW VARIABLES LIKE 'log_output'
+2026-12-20 00:51:45.821579	Query	CREATE DATABASE sql_practice CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2026-12-20 00:51:45.828044	Query	SELECT DATABASE()
+2026-12-20 00:51:45.828276	Query	CREATE TABLE customers (\n    id INT AUTO_INCREMENT PRIMARY KEY,\n    name VARCHAR(100) NOT NULL,\n    email VARCHAR(100) NOT NULL UNIQUE,\n    city VARCHAR(100),\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\n) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2026-12-20 00:51:45.848140	Query	CREATE TABLE orders (\n    id INT AUTO_INCREMENT PRIMARY KEY,\n    customer_id INT NOT NULL,\n    order_date DATE NOT NULL,\n    amount DECIMAL(10, 2) NOT NULL,\n    status VARCHAR(20) DEFAULT 'new',\n    FOREIGN KEY (customer_id) REFERENCES customers(id)\n) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2026-12-20 00:51:45.869440	Query	SHOW TABLES
+2026-12-20 00:51:45.870461	Query	DESCRIBE customers
+2026-12-20 00:51:45.871406	Query	DESCRIBE orders
+2026-12-20 00:51:45.872533	Query	INSERT INTO customers (name, email, city) VALUES\n  ('Ivan Ivanov', 'ivan@example.com', 'Moscow'),\n  ('Petr Petrov', 'petr@example.com', 'SPb'),\n  ('Maria Sidorova', 'maria@example.com', 'Moscow')
+2026-12-20 00:51:45.879451	Query	INSERT INTO orders (customer_id, order_date, amount, status) VALUES\n  (1,'2026-01-10',1500.00,'new'),\n  (1,'2026-01-15',2500.50,'paid'),\n  (2,'2026-02-01',999.99,'new')
+2026-12-20 00:51:45.882097	Query	SELECT * FROM customers
+2026-12-20 00:51:45.882241	Query	SELECT * FROM orders
+2026-12-20 00:51:45.882357	Query	SELECT c.name, o.amount, o.status FROM customers c JOIN orders o ON c.id=o.customer_id
+2026-12-20 00:51:45.882507	Query	CREATE OR REPLACE VIEW my_actions AS\nSELECT event_time,\n       command_type,\n       CONVERT(argument USING utf8mb4) AS argument\nFROM mysql.general_log\nWHERE user_host LIKE '%root%'\n  AND command_type = 'Query'\n  AND argument NOT LIKE 'SET %'\n  AND argument NOT LIKE 'SHOW %'\n  AND argument NOT LIKE 'SELECT @@%'\n  AND argument NOT LIKE 'SELECT DATABASE()%'\n  AND argument NOT LIKE 'SELECT * FROM my_actions%'\n  AND argument NOT LIKE 'TRUNCATE TABLE mysql.general_log%'\n  AND argument NOT LIKE 'CREATE OR REPLACE VIEW my_actions%'
+2026-12-20 00:51:45.887135	Query	SELECT * FROM my_actions ORDER BY event_time DESC LIMIT 30
+2026-12-20 00:51:45.949416	Query	select @@version_comment limit 1
+2026-12-20 00:51:45.949533	Query	SELECT DATABASE()
+2026-12-20 00:51:45.949680	Query	SELECT event_time, command_type, CONVERT(argument USING utf8mb4) FROM mysql.general_log WHERE user_host LIKE '%root%' AND command_type='Query' ORDER BY event_time

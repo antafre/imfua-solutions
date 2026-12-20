@@ -1,0 +1,48 @@
+3dc9c775cadc19137dfdc88c20e8d3d60d34214198986513ac6551b64649093c
+MYSQL_READY
+CONTAINER ID   IMAGE       COMMAND                  CREATED          STATUS          PORTS                 NAMES
+3dc9c775cadc   mysql:8.0   "docker-entrypoint.s…"   11 seconds ago   Up 10 seconds   3306/tcp, 33060/tcp   products-mysql
+mysql: [Warning] Using a password on the command line interface can be insecure.
+Database
+information_schema
+mysql
+performance_schema
+shop
+sys
+Tables_in_shop
+products1
+products2
+name	price
+Дыни	800
+Клубника	150
+Яблоки	120
+Лимоны	200
+name	price
+Дыни	800
+Клубника	150
+Каштаны	200
+Хурма	350
+name	price
+Дыни	800
+Лимоны	200
+name
+Дыни
+Клубника
+Яблоки
+Лимоны
+name
+Дыни
+Клубника
+Яблоки
+Лимоны
+Каштаны
+Хурма
+name	price
+Яблоки	120
+Лимоны	200
+name	price
+Дыни	800
+Клубника	150
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+products-mysql
+mysql_data
