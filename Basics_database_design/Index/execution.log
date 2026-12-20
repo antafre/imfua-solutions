@@ -1,0 +1,40 @@
+b9d804b98fc48f4f16f0cd4d1a7aca9f06fb21e0fdf6bc61cbba427b396c1ec3
+mysql: [Warning] Using a password on the command line interface can be insecure.
+Tables_in_index_practice
+customers
+orders
+id	name	email	city	created_at
+1	Иван Иванов	ivan@example.com	Москва	2026-12-20 03:18:23
+2	Пётр Петров	petr@example.com	Санкт-Петербург	2026-12-20 03:18:23
+3	Мария Сидорова	maria@example.com	Москва	2026-12-20 03:18:23
+4	Алексей Смирнов	alex@example.com	Казань	2026-12-20 03:18:23
+5	Ольга Кузнецова	olga@example.com	Новосибирск	2026-12-20 03:18:23
+id	customer_id	order_date	amount	status
+1	1	2026-10-01	1500.00	paid
+2	1	2026-10-05	2300.50	paid
+3	2	2026-10-03	800.00	new
+4	3	2026-10-07	4200.00	paid
+5	3	2026-10-10	1100.00	cancelled
+6	4	2026-10-12	950.00	new
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+orders	0	PRIMARY	1	id	A	1	NULL	NULL		BTREE			YES	NULL
+orders	1	customer_id	1	customer_id	A	1	NULL	NULL		BTREE			YES	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	ALL	NULL	NULL	NULL	NULL	6	16.67	Using where
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+orders	0	PRIMARY	1	id	A	1	NULL	NULL		BTREE			YES	NULL
+orders	1	customer_id	1	customer_id	A	1	NULL	NULL		BTREE			YES	NULL
+orders	1	idx_orders_date	1	order_date	A	6	NULL	NULL		BTREE			YES	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	ref	idx_orders_date	idx_orders_date	3	const	1	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	ALL	NULL	NULL	NULL	NULL	6	100.00	Using where
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	range	idx_orders_date	idx_orders_date	3	NULL	6	100.00	Using index condition
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	ref	idx_orders_customer_status	idx_orders_customer_status	87	const,const	2	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	NULL	ref	idx_orders_customer_status,idx_orders_cover	idx_orders_cover	87	const,const	2	100.00	Using index
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+my-mysql
+mysql_data
