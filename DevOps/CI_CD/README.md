@@ -26,10 +26,10 @@
 | 15 | CI/CD — Go GUI с публикацией бинарников в GitHub Releases | [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/CD_Go_GUI.md) | — | не сделано |
 | 16 | CI/CD — Hex Loader (Go GUI) с публикацией бинарников в GitHub Releases | [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/HexLoader.md) | — | не сделано |
 | 17 | CI/CD — Arduino Manager GUI (Go/Fyne) с публикацией бинарников в GitHub Releases | [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/ArduinoManager.md) | — | не сделано |
-| 18 | CI/CD (Deploy) — статический сайт на GitHub Pages | [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/CI_CD_static_site_Deploy.md) | — | не сделано (сайт на GitHub Pages не развёрнут) |
-| 19 | CI/CD (Deploy) — CI/CD на GitHub Pages | [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/CI_Deploy_GitHub_Pages.md) | — | не сделано (сайт на GitHub Pages не развёрнут) |
+| 18 | [CI/CD (Deploy) — статический сайт на GitHub Pages](https://github.com/antafre/cicd-static-pages) | [cicd-static-pages](https://github.com/antafre/cicd-static-pages) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/CI_CD_static_site_Deploy.md) | [run](https://github.com/antafre/cicd-static-pages/actions/runs/50589039606) · [site](https://antafre.github.io/cicd-static-pages/) | success (Pages deployed) |
+| 19 | [CI/CD (Deploy) — CI/CD на GitHub Pages (React/Vite)](https://github.com/antafre/cicd-hello-pages) | [cicd-hello-pages](https://github.com/antafre/cicd-hello-pages) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/CI_Deploy_GitHub_Pages.md) | [run](https://github.com/antafre/cicd-hello-pages/actions/runs/50589348013) · [site](https://antafre.github.io/cicd-hello-pages/) | success (Pages deployed) |
 
 ## Примечание
 - Для заданий, где нужен реальный Actions run, используются отдельные публичные репозитории `antafre/cicd-*` / `my-first-cicd`.
-- Пункты 5–19 пока не выполнены, поэтому прямых ссылок на решения по ним нет (есть только ссылки на условия).
-- GitHub Pages-сайта нет, потому что задания 18–19 (деплой на GitHub Pages) ещё не выполнены.
+- Пункты 5–17 пока не выполнены, поэтому прямых ссылок на решения по ним нет (есть только ссылки на условия).
+- GitHub Pages-задания 18–19 выполнены: сайты задеплоены и доступны по ссылкам в таблице.
