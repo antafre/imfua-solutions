@@ -1,0 +1,59 @@
+05f0f764141ac6c8d2b677fda4f90f313fcdbf83b1d0b12e25baea4b0f712bae
+mysql: [Warning] Using a password on the command line interface can be insecure.
+report_id	report_date	customer_id	customer_name	product_id	product_name	price	quantity
+1101	2026-03-05	12	Дания	101	Дыни	800.00	1100
+1101	2026-03-05	12	Дания	102	Клубника	150.00	300
+1102	2026-03-07	23	Испания	103	Яблоки	120.00	1700
+1103	2026-03-08	25	Албания	104	Лимоны	200.00	500
+1104	2026-03-10	12	Дания	101	Дыни	800.00	2500
+1105	2026-03-12	25	Албания	103	Яблоки	120.00	2000
+1105	2026-03-12	25	Албания	104	Лимоны	200.00	700
+report_id	customer_name
+1101	Дания (обновл.)
+1101	Дания
+1104	Дания
+report_id	report_date	customer_id	customer_name	product_id	product_name	price	quantity
+1101	2026-03-05	12	Дания (обновл.)	101	Дыни	800.00	1100
+1101	2026-03-05	12	Дания	102	Клубника	150.00	300
+1103	2026-03-08	25	Албания	104	Лимоны	200.00	500
+1104	2026-03-10	12	Дания	101	Дыни	800.00	2500
+1105	2026-03-12	25	Албания	103	Яблоки	120.00	2000
+1105	2026-03-12	25	Албания	104	Лимоны	200.00	700
+report_id	report_date	customer_id	customer_name	product_id	product_name	price	quantity
+NULL	NULL	30	Греция	NULL	NULL	NULL	NULL
+customer_id	customer_name
+12	Дания
+23	Испания
+25	Албания
+product_id	product_name	price
+101	Дыни	800.00
+102	Клубника	150.00
+103	Яблоки	120.00
+104	Лимоны	200.00
+report_id	report_date	customer_id
+1101	2026-03-05	12
+1102	2026-03-07	23
+1103	2026-03-08	25
+1104	2026-03-10	12
+1105	2026-03-12	25
+report_id	product_id	quantity
+1101	101	1100
+1101	102	300
+1102	103	1700
+1103	104	500
+1104	101	2500
+1105	103	2000
+1105	104	700
+bad_rows
+7
+item_rows
+7
+bad_total
+3609000.00
+norm_total
+3609000.00
+customer_name	spent
+Дания	2925000.00
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+norm1-mysql
+norm1_data
