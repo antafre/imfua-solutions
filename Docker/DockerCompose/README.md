@@ -1,26 +1,29 @@
 # Docker / Docker Compose — решения
 
-Задания из `rurewa/imfua` (раздел Docker DockerCompose). Для каждого проекта сохранены compose-файлы/команды и лог выполнения.
+Задания расположены **в том же порядке**, что и в README преподавателя: https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/README.md
 
 ## Навигация
 - [⬅️ К корню репозитория](../../README.md)
 - [Docker ImageLibrary](../ImageLibrary/)
 - [Docker Dockerfile](../Dockerfile/)
 
-## Проекты
+## Проекты (порядок как у преподавателя)
 
-| Проект | Папка | Лог | Команды | Примечание |
-|---|---|---|---|---|
-| CloudBeaver | [CloudBeaver](./CloudBeaver/) | [execution.log](./CloudBeaver/execution.log) | [commands](./CloudBeaver/commands.sh) | compose up/ps/logs/down зафиксированы |
-| Homehub | [Homehub](./Homehub/) | [execution.log](./Homehub/execution.log) | [commands](./Homehub/commands.sh) | compose up/ps/logs/down зафиксированы |
-| Joomla | [Joomla](./Joomla/) | [execution.log](./Joomla/execution.log) | [commands](./Joomla/commands.sh) | compose up/ps/logs/down зафиксированы |
-| LibreDB_Studio | [LibreDB_Studio](./LibreDB_Studio/) | [execution.log](./LibreDB_Studio/execution.log) | [commands](./LibreDB_Studio/commands.sh) | compose up/ps/logs/down зафиксированы |
-| PostgreSQL_pgAdmin | [PostgreSQL_pgAdmin](./PostgreSQL_pgAdmin/) | [execution.log](./PostgreSQL_pgAdmin/execution.log) | [commands](./PostgreSQL_pgAdmin/commands.sh) | compose up/ps/logs/down зафиксированы |
-| PostgresSQL | [PostgresSQL](./PostgresSQL/) | [execution.log](./PostgresSQL/execution.log) | [commands](./PostgresSQL/commands.sh) | compose up/ps/logs/down зафиксированы |
-| WordPress | [WordPress](./WordPress/) | [execution.log](./WordPress/execution.log) | [commands](./WordPress/commands.sh) | compose up/ps/logs/down зафиксированы |
-| drawDB | [drawDB](./drawDB/) | [execution.log](./drawDB/execution.log) | [commands](./drawDB/commands.sh) | compose up/ps/logs/down зафиксированы |
-| mySQLphpMyAdmin | [mySQLphpMyAdmin](./mySQLphpMyAdmin/) | [execution.log](./mySQLphpMyAdmin/execution.log) | [commands](./mySQLphpMyAdmin/commands.sh) | compose up/ps/logs/down зафиксированы |
-| videoeditor | [videoeditor](./videoeditor/) | [execution.log](./videoeditor/execution.log) | [commands](./videoeditor/commands.sh) | попытка запуска + ограничение (.env) в логе |
+| № | Задание (источник) | Папка в этом репо | Статус | Лог | Команды |
+|---:|---|---|---|---|---|
+| 1 | [Joomla](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/joomla.md) | [Joomla](./Joomla/) | выполнено (см. лог) | [execution.log](./Joomla/execution.log) | [commands.sh](./Joomla/commands.sh) |
+| 2 | [WordPress](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/WordPress.md) | [WordPress](./WordPress/) | выполнено (см. лог) | [execution.log](./WordPress/execution.log) | [commands.sh](./WordPress/commands.sh) |
+| 3 | [MySQL + phpMyAdmin](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/mySQLphpMyAdmin.md) | [mySQLphpMyAdmin](./mySQLphpMyAdmin/) | выполнено (см. лог) | [execution.log](./mySQLphpMyAdmin/execution.log) | [commands.sh](./mySQLphpMyAdmin/commands.sh) |
+| 4 | [PostgresSQL](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/PostgresSQL.md) | [PostgresSQL](./PostgresSQL/) | выполнено (см. лог) | [execution.log](./PostgresSQL/execution.log) | [commands.sh](./PostgresSQL/commands.sh) |
+| 5 | [PostgreSQL+pgAdmin](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/PostgreSQL_pgAdmin.md) | [PostgreSQL_pgAdmin](./PostgreSQL_pgAdmin/) | выполнено (см. лог) | [execution.log](./PostgreSQL_pgAdmin/execution.log) | [commands.sh](./PostgreSQL_pgAdmin/commands.sh) |
+| 6 | [drawDB](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/drawDB.md) | [drawDB](./drawDB/) | выполнено (см. лог) | [execution.log](./drawDB/execution.log) | [commands.sh](./drawDB/commands.sh) |
+| 7 | [LibreDB Studio](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/LibreDB_Studio.md) | [LibreDB_Studio](./LibreDB_Studio/) | выполнено (см. лог) | [execution.log](./LibreDB_Studio/execution.log) | [commands.sh](./LibreDB_Studio/commands.sh) |
+| 8 | [Homehub](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/Homehub.md) | [Homehub](./Homehub/) | выполнено (см. лог) | [execution.log](./Homehub/execution.log) | [commands.sh](./Homehub/commands.sh) |
+| 9 | [CloudBeaver](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/CloudBeaver.md) | [CloudBeaver](./CloudBeaver/) | выполнено (см. лог) | [execution.log](./CloudBeaver/execution.log) | [commands.sh](./CloudBeaver/commands.sh) |
+| 10 | [arcada (пока не обязательный)](https://github.com/mehanix/arcada) | `arcada` (нет) | не выполнено (папка не создана) | — | — |
 
-## Примечания
-- Проверка в headless WSL выполнялась через `docker compose ps`, `curl`, `docker compose logs`.
+## Дополнительно
+- [videoeditor](./videoeditor/) — попытка запуска по инструкции, ограничение `.env` зафиксировано в логе (в списке преподавателя отдельным пунктом не был, но задание есть в репо курса).
+
+## Примечание
+- Проверка в headless WSL: `docker compose ps`, `curl`, `docker compose logs`, затем `down -v`.
