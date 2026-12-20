@@ -37,12 +37,17 @@
 
 ## CI/CD репозитории (реальные Actions)
 
-- https://github.com/antafre/my-first-cicd — Hello pipeline (success)
-- https://github.com/antafre/cicd-python-app — Python CI (lint/test matrix + Docker build)
-- https://github.com/antafre/cicd-node-app — Node.js CI (lint/test matrix + Docker build)
-- https://github.com/antafre/cicd-go-app — Go CI (lint/test + coverage + Docker build)
+Все пайплайны выполнены как отдельные публичные репозитории с реальными запусками GitHub Actions:
 
-Подробная сводка и ссылки на runs: [`DevOps/CI_CD/README.md`](./DevOps/CI_CD/README.md).
+| Категория | Репозитории |
+|---|---|
+| Базовые CI | [my-first-cicd](https://github.com/antafre/my-first-cicd) · [cicd-python-app](https://github.com/antafre/cicd-python-app) · [cicd-node-app](https://github.com/antafre/cicd-node-app) · [cicd-go-app](https://github.com/antafre/cicd-go-app) |
+| CI по языкам | [cicd-rust-app](https://github.com/antafre/cicd-rust-app) · [cicd-php-app](https://github.com/antafre/cicd-php-app) · [cicd-cpp-app](https://github.com/antafre/cicd-cpp-app) · [cicd-java-app](https://github.com/antafre/cicd-java-app) |
+| Публикация в GHCR | [cicd-rust-ghcr](https://github.com/antafre/cicd-rust-ghcr) · [cicd-go-ghcr](https://github.com/antafre/cicd-go-ghcr) |
+| Бинарники в Releases | [cicd-go-binaries](https://github.com/antafre/cicd-go-binaries) · [cicd-python-pyinstaller](https://github.com/antafre/cicd-python-pyinstaller) · [cicd-dotnet-binaries](https://github.com/antafre/cicd-dotnet-binaries) · [cicd-go-gui](https://github.com/antafre/cicd-go-gui) · [cicd-hex-loader](https://github.com/antafre/cicd-hex-loader) · [cicd-arduino-manager](https://github.com/antafre/cicd-arduino-manager) |
+| Deploy на GitHub Pages | [cicd-static-pages](https://github.com/antafre/cicd-static-pages) ([сайт](https://antafre.github.io/cicd-static-pages/)) · [cicd-hello-pages](https://github.com/antafre/cicd-hello-pages) ([сайт](https://antafre.github.io/cicd-hello-pages/)) |
+
+Подробная сводка с run-ссылками по каждому пункту: [`DevOps/CI_CD/README.md`](./DevOps/CI_CD/README.md).
 
 ## Источник заданий
 
