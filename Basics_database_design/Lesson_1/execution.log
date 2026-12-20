@@ -1,0 +1,36 @@
+77b78a8c98837951317a2caf4b919da8f6a872be288dbc422c4c7afdf51359eb
+mysql: [Warning] Using a password on the command line interface can be insecure.
+customer_id	customer_name
+12	Дания
+23	Испания
+25	Албания
+product_id	product_name	price
+101	Дыня	800
+102	Клубника	150
+103	Яблоко	120
+104	Лимон	200
+report_id	report_date	customer_id
+1101	2026-03-05	12
+1102	2026-03-07	23
+1103	2026-03-08	25
+1104	2026-03-10	12
+1105	2026-03-12	25
+report_id	product_id	quantity
+1101	101	1100
+1101	102	300
+1102	103	1700
+1103	104	500
+1104	101	2500
+1105	103	2000
+1105	104	700
+report_id	report_date	customer_name	product_name	price	quantity	total
+1101	2026-03-05	Дания	Дыня	800	1100	880000
+1101	2026-03-05	Дания	Клубника	150	300	45000
+1102	2026-03-07	Испания	Яблоко	120	1700	204000
+1103	2026-03-08	Албания	Лимон	200	500	100000
+1104	2026-03-10	Дания	Дыня	800	2500	2000000
+1105	2026-03-12	Албания	Яблоко	120	2000	240000
+1105	2026-03-12	Албания	Лимон	200	700	140000
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+my-mysql
+mysql_data

@@ -1,0 +1,120 @@
+  (102, 'Клубника', 150),
+  (103, 'Яблоко',   120),
+  (104, 'Лимон',    200)
+2026-12-20T03:27:53.717439Z	    9 Query	CREATE TABLE reports (
+    report_id   INT PRIMARY KEY,
+    report_date DATE NOT NULL,
+    customer_id INT NOT NULL,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2026-12-20T03:27:53.828573Z	    9 Query	INSERT INTO reports (report_id, report_date, customer_id) VALUES
+  (1101, '2026-03-05', 12),
+  (1102, '2026-03-07', 23),
+  (1103, '2026-03-08', 25),
+  (1104, '2026-03-10', 12),
+  (1105, '2026-03-12', 25)
+2026-12-20T03:27:53.843588Z	    9 Query	CREATE TABLE report_items (
+    report_id  INT NOT NULL,
+    product_id INT NOT NULL,
+    quantity   INT NOT NULL,
+    PRIMARY KEY (report_id, product_id),
+    FOREIGN KEY (report_id)  REFERENCES reports(report_id),
+    FOREIGN KEY (product_id) REFERENCES products(product_id)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2026-12-20T03:27:53.963422Z	    9 Query	INSERT INTO report_items (report_id, product_id, quantity) VALUES
+  (1101, 101, 1100),
+  (1101, 102,  300),
+  (1102, 103, 1700),
+  (1103, 104,  500),
+  (1104, 101, 2500),
+  (1105, 103, 2000),
+  (1105, 104,  700)
+2026-12-20T03:27:53.976895Z	    9 Query	SELECT * FROM customers
+2026-12-20T03:27:53.977468Z	    9 Query	SELECT * FROM products
+2026-12-20T03:27:53.977877Z	    9 Query	SELECT * FROM reports
+2026-12-20T03:27:53.978215Z	    9 Query	SELECT * FROM report_items
+2026-12-20T03:27:53.978345Z	    9 Query	SELECT r.report_id, r.report_date, c.customer_name, p.product_name, p.price, ri.quantity,
+       (p.price * ri.quantity) AS total
+FROM report_items ri
+JOIN reports r ON r.report_id=ri.report_id
+JOIN customers c ON c.customer_id=r.customer_id
+JOIN products p ON p.product_id=ri.product_id
+ORDER BY r.report_id, p.product_id
+2026-12-20T03:27:53.978586Z	    9 Quit	
+2026-12-20T03:27:54.043047Z	   10 Connect	root@localhost on  using Socket
+2026-12-20T03:27:54.043158Z	   10 Query	/*!40100 SET @@SQL_MODE='' */
+2026-12-20T03:27:54.043223Z	   10 Query	/*!40103 SET TIME_ZONE='+00:00' */
+2026-12-20T03:27:54.043280Z	   10 Query	/*!80000 SET SESSION information_schema_stats_expiry=0 */
+2026-12-20T03:27:54.043327Z	   10 Query	SET SESSION NET_READ_TIMEOUT= 86400, SESSION NET_WRITE_TIMEOUT= 86400
+2026-12-20T03:27:54.043398Z	   10 Query	SHOW VARIABLES LIKE 'gtid_mode'
+2026-12-20T03:27:54.046414Z	   10 Query	SELECT LOGFILE_GROUP_NAME, FILE_NAME, TOTAL_EXTENTS, INITIAL_SIZE, ENGINE, EXTRA FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'UNDO LOG' AND FILE_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IN (SELECT DISTINCT LOGFILE_GROUP_NAME FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('sales'))) GROUP BY LOGFILE_GROUP_NAME, FILE_NAME, ENGINE, TOTAL_EXTENTS, INITIAL_SIZE ORDER BY LOGFILE_GROUP_NAME
+2026-12-20T03:27:54.048624Z	   10 Query	SELECT DISTINCT TABLESPACE_NAME, FILE_NAME, LOGFILE_GROUP_NAME, EXTENT_SIZE, INITIAL_SIZE, ENGINE FROM INFORMATION_SCHEMA.FILES WHERE FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('sales')) ORDER BY TABLESPACE_NAME, LOGFILE_GROUP_NAME
+2026-12-20T03:27:54.049359Z	   10 Query	SHOW VARIABLES LIKE 'ndbinfo\_version'
+2026-12-20T03:27:54.050736Z	   10 Init DB	sales
+2026-12-20T03:27:54.050796Z	   10 Query	SHOW CREATE DATABASE IF NOT EXISTS `sales`
+2026-12-20T03:27:54.050887Z	   10 Query	show tables
+2026-12-20T03:27:54.051608Z	   10 Query	show table status like 'customers'
+2026-12-20T03:27:54.052163Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:27:54.052241Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.052284Z	   10 Query	show create table `customers`
+2026-12-20T03:27:54.052467Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.052608Z	   10 Query	show fields from `customers`
+2026-12-20T03:27:54.053388Z	   10 Query	show fields from `customers`
+2026-12-20T03:27:54.053860Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `customers`
+2026-12-20T03:27:54.054006Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.054081Z	   10 Query	use `sales`
+2026-12-20T03:27:54.054151Z	   10 Query	select @@collation_database
+2026-12-20T03:27:54.054217Z	   10 Query	SHOW TRIGGERS LIKE 'customers'
+2026-12-20T03:27:54.054828Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.054885Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.054967Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales' AND TABLE_NAME = 'customers'
+2026-12-20T03:27:54.055220Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.055290Z	   10 Query	show table status like 'products'
+2026-12-20T03:27:54.055821Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:27:54.055878Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.055944Z	   10 Query	show create table `products`
+2026-12-20T03:27:54.056083Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.056155Z	   10 Query	show fields from `products`
+2026-12-20T03:27:54.056704Z	   10 Query	show fields from `products`
+2026-12-20T03:27:54.057176Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `products`
+2026-12-20T03:27:54.057326Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.057397Z	   10 Query	use `sales`
+2026-12-20T03:27:54.057461Z	   10 Query	select @@collation_database
+2026-12-20T03:27:54.057528Z	   10 Query	SHOW TRIGGERS LIKE 'products'
+2026-12-20T03:27:54.057885Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.057943Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.058003Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales' AND TABLE_NAME = 'products'
+2026-12-20T03:27:54.058129Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.058187Z	   10 Query	show table status like 'report\_items'
+2026-12-20T03:27:54.058649Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:27:54.058701Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.058758Z	   10 Query	show create table `report_items`
+2026-12-20T03:27:54.058930Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.058995Z	   10 Query	show fields from `report_items`
+2026-12-20T03:27:54.059399Z	   10 Query	show fields from `report_items`
+2026-12-20T03:27:54.059831Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `report_items`
+2026-12-20T03:27:54.059972Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.060061Z	   10 Query	use `sales`
+2026-12-20T03:27:54.060127Z	   10 Query	select @@collation_database
+2026-12-20T03:27:54.060189Z	   10 Query	SHOW TRIGGERS LIKE 'report\_items'
+2026-12-20T03:27:54.060582Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.060650Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.060717Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales' AND TABLE_NAME = 'report_items'
+2026-12-20T03:27:54.060873Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.060954Z	   10 Query	show table status like 'reports'
+2026-12-20T03:27:54.061557Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:27:54.061663Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.061736Z	   10 Query	show create table `reports`
+2026-12-20T03:27:54.061877Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.061942Z	   10 Query	show fields from `reports`
+2026-12-20T03:27:54.062337Z	   10 Query	show fields from `reports`
+2026-12-20T03:27:54.062772Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `reports`
+2026-12-20T03:27:54.062946Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.063026Z	   10 Query	use `sales`
+2026-12-20T03:27:54.063110Z	   10 Query	select @@collation_database
+2026-12-20T03:27:54.063183Z	   10 Query	SHOW TRIGGERS LIKE 'reports'
+2026-12-20T03:27:54.063519Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.063583Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:27:54.063643Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales' AND TABLE_NAME = 'reports'
+2026-12-20T03:27:54.063772Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:27:54.063835Z	   10 Quit	
