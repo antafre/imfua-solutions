@@ -5,15 +5,15 @@
 > Аккаунт публикации: `antafre`  
 > Среда выполнения: Linux/WSL (headless), Docker Engine (`docker.io`) + Docker Compose v2, MySQL 8.0 в контейнерах.
 
-## Быстрая навигация
+## Быстрая навигация (1 клик до решения)
 
-| Раздел | Что внутри | Открыть |
-|---|---|---|
-| Docker / ImageLibrary | Запуски готовых образов (nginx, db, adminer, portainer и т.д.) с командами и логами | [`Docker/ImageLibrary/`](./Docker/ImageLibrary/) |
-| Docker / Dockerfile | Сборка и запуск образов из Dockerfile (в т.ч. C++/Qt/FTXUI/dotNet/Python/Node/Java и др.) | [`Docker/Dockerfile/`](./Docker/Dockerfile/) |
-| Docker / Docker Compose | Compose-проекты (WordPress/Joomla/Postgres+pgAdmin/CloudBeaver/drawDB/Homehub и др.) | [`Docker/DockerCompose/`](./Docker/DockerCompose/) |
-| DevOps / CI-CD | Реальные GitHub Actions пайплайны (отдельные репозитории) + ссылки на runs/logs | [`DevOps/CI_CD/`](./DevOps/CI_CD/) |
-| Basics DB Design | Практики по MySQL/нормализации/индексам (SQL, run.sh, execution.log, dump) | [`Basics_database_design/`](./Basics_database_design/) |
+- **Docker ImageLibrary (по порядку преподавателя):** [открыть список решений](./Docker/ImageLibrary/README.md)
+- **Docker Dockerfile (по порядку преподавателя):** [открыть список решений](./Docker/Dockerfile/README.md)
+- **Docker Docker Compose (по порядку преподавателя):** [открыть список решений](./Docker/DockerCompose/README.md)
+- **DevOps CI/CD (по порядку преподавателя):** [открыть список решений](./DevOps/CI_CD/README.md)
+- **Basics DB Design (по порядку преподавателя):** [открыть список решений](./Basics_database_design/README.md)
+
+> В каждом разделе первый столбец таблицы ведёт **сразу в решение** (папку/репозиторий). Рядом есть ссылка на условие.
 
 ## Структура репозитория
 
