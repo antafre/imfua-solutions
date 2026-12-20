@@ -1,0 +1,30 @@
+2026-12-20T02:06:29.270828Z	   10 Query	show create table `employees`
+2026-12-20T02:06:29.271006Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.271084Z	   10 Query	show fields from `employees`
+2026-12-20T02:06:29.271601Z	   10 Query	show fields from `employees`
+2026-12-20T02:06:29.272100Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `employees`
+2026-12-20T02:06:29.272282Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T02:06:29.272380Z	   10 Query	use `alias_db`
+2026-12-20T02:06:29.272460Z	   10 Query	select @@collation_database
+2026-12-20T02:06:29.272579Z	   10 Query	SHOW TRIGGERS LIKE 'employees'
+2026-12-20T02:06:29.273005Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.273089Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T02:06:29.273212Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'alias_db' AND TABLE_NAME = 'employees'
+2026-12-20T02:06:29.273359Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.273440Z	   10 Query	show table status like 'orders'
+2026-12-20T02:06:29.273986Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T02:06:29.274045Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T02:06:29.274100Z	   10 Query	show create table `orders`
+2026-12-20T02:06:29.274257Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.274322Z	   10 Query	show fields from `orders`
+2026-12-20T02:06:29.274846Z	   10 Query	show fields from `orders`
+2026-12-20T02:06:29.275330Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `orders`
+2026-12-20T02:06:29.275463Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T02:06:29.275533Z	   10 Query	use `alias_db`
+2026-12-20T02:06:29.275605Z	   10 Query	select @@collation_database
+2026-12-20T02:06:29.275680Z	   10 Query	SHOW TRIGGERS LIKE 'orders'
+2026-12-20T02:06:29.276069Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.276130Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T02:06:29.276193Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'alias_db' AND TABLE_NAME = 'orders'
+2026-12-20T02:06:29.276325Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T02:06:29.276416Z	   10 Quit	
