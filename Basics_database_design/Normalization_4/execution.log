@@ -1,0 +1,35 @@
+5ef2b3865eba4b8fee90c6ade5b06dab8b7975d3790a875209647d208d0679c5
+mysql: [Warning] Using a password on the command line interface can be insecure.
+order_id	order_date	client_id	product_id	product_name	price	rep_id	rep_name	quantity
+9001	2026-05-01	501	101	Дыни	800.00	1	Петров	10
+9001	2026-05-01	501	102	Клубника	150.00	1	Петров	5
+9002	2026-05-02	502	103	Яблоки	120.00	2	Смирнова	20
+9003	2026-05-03	503	104	Лимоны	200.00	1	Петров	7
+rep_id	rep_name
+1	Петров
+2	Смирнова
+client_id
+501
+502
+503
+product_id	product_name	price
+101	Дыни	800.00
+102	Клубника	150.00
+103	Яблоки	120.00
+104	Лимоны	200.00
+order_id	order_date	client_id	rep_id
+9001	2026-05-01	501	1
+9002	2026-05-02	502	2
+9003	2026-05-03	503	1
+order_id	product_id	quantity
+9001	101	10
+9001	102	5
+9002	103	20
+9003	104	7
+bad_total
+12550.00
+norm_total
+12550.00
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+norm4-mysql
+norm4_data

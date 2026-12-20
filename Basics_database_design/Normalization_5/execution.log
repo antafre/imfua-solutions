@@ -1,0 +1,35 @@
+4c861a8277a13dca19cd33a0add1c92e686cf0f7ced97823311e4a52bd7cf5f6
+mysql: [Warning] Using a password on the command line interface can be insecure.
+order_id	order_date	client_id	client_name	product_id	product_name	price	category_id	category_name	quantity
+9001	2026-05-01	501	ООО Ромашка	101	Дыни	800.00	10	Фрукты	10
+9001	2026-05-01	501	ООО Ромашка	102	Клубника	150.00	10	Фрукты	5
+9002	2026-05-02	502	ИП Иванов	103	Яблоки	120.00	10	Фрукты	20
+9003	2026-05-03	503	ООО Лето	104	Лимоны	200.00	11	Цитрусы	7
+client_id	client_name
+501	ООО Ромашка
+502	ИП Иванов
+503	ООО Лето
+category_id	category_name
+10	Фрукты
+11	Цитрусы
+product_id	product_name	price	category_id
+101	Дыни	800.00	10
+102	Клубника	150.00	10
+103	Яблоки	120.00	10
+104	Лимоны	200.00	11
+order_id	order_date	client_id
+9001	2026-05-01	501
+9002	2026-05-02	502
+9003	2026-05-03	503
+order_id	product_id	quantity
+9001	101	10
+9001	102	5
+9002	103	20
+9003	104	7
+bad_total
+12550.00
+norm_total
+12550.00
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+norm5-mysql
+norm5_data

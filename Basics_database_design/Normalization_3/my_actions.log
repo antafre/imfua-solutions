@@ -1,0 +1,120 @@
+2026-12-20T03:16:13.206993Z	    9 Init DB	norm3_db
+2026-12-20T03:16:13.207101Z	    9 Query	CREATE TABLE sales_unnormalized (
+  employee_id INT,
+  employee_name VARCHAR(100),
+  sale_month VARCHAR(20),
+  sales_amount DECIMAL(10,2),
+  department_id INT,
+  department_name VARCHAR(100)
+)
+2026-12-20T03:16:13.261084Z	    9 Query	INSERT INTO sales_unnormalized VALUES
+(1,'Иванов Иван','2026-01',100000,10,'Отдел реализации'),
+(1,'Иванов Иван','2026-02',120000,10,'Отдел реализации'),
+(2,'Петров Петр','2026-01',90000,20,'Отдел развития'),
+(2,'Петров Петр','2026-02',95000,20,'Отдел развития'),
+(3,'Сидорова Анна','2026-01',110000,30,'Отдел экспорта'),
+(3,'Сидорова Анна','2026-02',115000,30,'Отдел экспорта')
+2026-12-20T03:16:13.274571Z	    9 Query	SELECT * FROM sales_unnormalized
+2026-12-20T03:16:13.274833Z	    9 Query	CREATE TABLE departments (
+  department_id INT PRIMARY KEY,
+  department_name VARCHAR(100) NOT NULL
+)
+2026-12-20T03:16:13.327253Z	    9 Query	CREATE TABLE employees (
+  employee_id INT PRIMARY KEY,
+  employee_name VARCHAR(100) NOT NULL,
+  department_id INT NOT NULL,
+  FOREIGN KEY (department_id) REFERENCES departments(department_id)
+)
+2026-12-20T03:16:13.399670Z	    9 Query	CREATE TABLE sales (
+  employee_id INT NOT NULL,
+  sale_month VARCHAR(20) NOT NULL,
+  sales_amount DECIMAL(10,2) NOT NULL,
+  PRIMARY KEY (employee_id, sale_month),
+  FOREIGN KEY (employee_id) REFERENCES employees(employee_id)
+)
+2026-12-20T03:16:13.456675Z	    9 Query	INSERT INTO departments SELECT DISTINCT department_id, department_name FROM sales_unnormalized
+2026-12-20T03:16:13.464333Z	    9 Query	INSERT INTO employees SELECT DISTINCT employee_id, employee_name, department_id FROM sales_unnormalized
+2026-12-20T03:16:13.473680Z	    9 Query	INSERT INTO sales SELECT employee_id, sale_month, sales_amount FROM sales_unnormalized
+2026-12-20T03:16:13.484167Z	    9 Query	SELECT * FROM departments
+2026-12-20T03:16:13.484334Z	    9 Query	SELECT * FROM employees
+2026-12-20T03:16:13.484419Z	    9 Query	SELECT * FROM sales
+2026-12-20T03:16:13.484509Z	    9 Query	SELECT SUM(sales_amount) AS bad_total FROM sales_unnormalized
+2026-12-20T03:16:13.484670Z	    9 Query	SELECT SUM(sales_amount) AS norm_total FROM sales
+2026-12-20T03:16:13.484745Z	    9 Quit	
+2026-12-20T03:16:13.547035Z	   10 Connect	root@localhost on  using Socket
+2026-12-20T03:16:13.547122Z	   10 Query	/*!40100 SET @@SQL_MODE='' */
+2026-12-20T03:16:13.547174Z	   10 Query	/*!40103 SET TIME_ZONE='+00:00' */
+2026-12-20T03:16:13.547233Z	   10 Query	/*!80000 SET SESSION information_schema_stats_expiry=0 */
+2026-12-20T03:16:13.547280Z	   10 Query	SET SESSION NET_READ_TIMEOUT= 86400, SESSION NET_WRITE_TIMEOUT= 86400
+2026-12-20T03:16:13.547346Z	   10 Query	SHOW VARIABLES LIKE 'gtid_mode'
+2026-12-20T03:16:13.549808Z	   10 Query	SELECT LOGFILE_GROUP_NAME, FILE_NAME, TOTAL_EXTENTS, INITIAL_SIZE, ENGINE, EXTRA FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'UNDO LOG' AND FILE_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IN (SELECT DISTINCT LOGFILE_GROUP_NAME FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('norm3_db'))) GROUP BY LOGFILE_GROUP_NAME, FILE_NAME, ENGINE, TOTAL_EXTENTS, INITIAL_SIZE ORDER BY LOGFILE_GROUP_NAME
+2026-12-20T03:16:13.551570Z	   10 Query	SELECT DISTINCT TABLESPACE_NAME, FILE_NAME, LOGFILE_GROUP_NAME, EXTENT_SIZE, INITIAL_SIZE, ENGINE FROM INFORMATION_SCHEMA.FILES WHERE FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('norm3_db')) ORDER BY TABLESPACE_NAME, LOGFILE_GROUP_NAME
+2026-12-20T03:16:13.552194Z	   10 Query	SHOW VARIABLES LIKE 'ndbinfo\_version'
+2026-12-20T03:16:13.553383Z	   10 Init DB	norm3_db
+2026-12-20T03:16:13.553444Z	   10 Query	SHOW CREATE DATABASE IF NOT EXISTS `norm3_db`
+2026-12-20T03:16:13.553553Z	   10 Query	show tables
+2026-12-20T03:16:13.554262Z	   10 Query	show table status like 'departments'
+2026-12-20T03:16:13.554778Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:13.554832Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.554880Z	   10 Query	show create table `departments`
+2026-12-20T03:16:13.555000Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.555062Z	   10 Query	show fields from `departments`
+2026-12-20T03:16:13.555739Z	   10 Query	show fields from `departments`
+2026-12-20T03:16:13.556192Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `departments`
+2026-12-20T03:16:13.556348Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.556428Z	   10 Query	use `norm3_db`
+2026-12-20T03:16:13.556485Z	   10 Query	select @@collation_database
+2026-12-20T03:16:13.556606Z	   10 Query	SHOW TRIGGERS LIKE 'departments'
+2026-12-20T03:16:13.557203Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.557279Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.557438Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm3_db' AND TABLE_NAME = 'departments'
+2026-12-20T03:16:13.557771Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.557869Z	   10 Query	show table status like 'employees'
+2026-12-20T03:16:13.558423Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:13.558499Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.558628Z	   10 Query	show create table `employees`
+2026-12-20T03:16:13.558858Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.558957Z	   10 Query	show fields from `employees`
+2026-12-20T03:16:13.559463Z	   10 Query	show fields from `employees`
+2026-12-20T03:16:13.560018Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `employees`
+2026-12-20T03:16:13.560164Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.560247Z	   10 Query	use `norm3_db`
+2026-12-20T03:16:13.560320Z	   10 Query	select @@collation_database
+2026-12-20T03:16:13.560389Z	   10 Query	SHOW TRIGGERS LIKE 'employees'
+2026-12-20T03:16:13.560846Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.560909Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.560971Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm3_db' AND TABLE_NAME = 'employees'
+2026-12-20T03:16:13.561092Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.561155Z	   10 Query	show table status like 'sales'
+2026-12-20T03:16:13.561638Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:13.561694Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.561740Z	   10 Query	show create table `sales`
+2026-12-20T03:16:13.561863Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.561925Z	   10 Query	show fields from `sales`
+2026-12-20T03:16:13.562356Z	   10 Query	show fields from `sales`
+2026-12-20T03:16:13.562772Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sales`
+2026-12-20T03:16:13.562926Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.563010Z	   10 Query	use `norm3_db`
+2026-12-20T03:16:13.563078Z	   10 Query	select @@collation_database
+2026-12-20T03:16:13.563142Z	   10 Query	SHOW TRIGGERS LIKE 'sales'
+2026-12-20T03:16:13.563505Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.563567Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.563646Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm3_db' AND TABLE_NAME = 'sales'
+2026-12-20T03:16:13.563760Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.563826Z	   10 Query	show table status like 'sales\_unnormalized'
+2026-12-20T03:16:13.564294Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:13.564349Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.564395Z	   10 Query	show create table `sales_unnormalized`
+2026-12-20T03:16:13.564578Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.564669Z	   10 Query	show fields from `sales_unnormalized`
+2026-12-20T03:16:13.565157Z	   10 Query	show fields from `sales_unnormalized`
+2026-12-20T03:16:13.565617Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sales_unnormalized`
+2026-12-20T03:16:13.565768Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.565849Z	   10 Query	use `norm3_db`
+2026-12-20T03:16:13.565929Z	   10 Query	select @@collation_database
+2026-12-20T03:16:13.566003Z	   10 Query	SHOW TRIGGERS LIKE 'sales\_unnormalized'
+2026-12-20T03:16:13.566335Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.566392Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:13.566451Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm3_db' AND TABLE_NAME = 'sales_unnormalized'
+2026-12-20T03:16:13.566576Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:13.566639Z	   10 Quit	

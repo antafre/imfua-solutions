@@ -1,0 +1,120 @@
+2026-12-20T03:16:47.617078Z	    9 Query	INSERT INTO products SELECT DISTINCT product_id, product_name, price FROM orders_unnormalized
+2026-12-20T03:16:47.628162Z	    9 Query	INSERT INTO orders SELECT DISTINCT order_id, order_date, client_id, rep_id FROM orders_unnormalized
+2026-12-20T03:16:47.643135Z	    9 Query	INSERT INTO order_items SELECT order_id, product_id, quantity FROM orders_unnormalized
+2026-12-20T03:16:47.653078Z	    9 Query	SELECT * FROM representatives
+2026-12-20T03:16:47.653243Z	    9 Query	SELECT * FROM clients
+2026-12-20T03:16:47.653331Z	    9 Query	SELECT * FROM products
+2026-12-20T03:16:47.653407Z	    9 Query	SELECT * FROM orders
+2026-12-20T03:16:47.653481Z	    9 Query	SELECT * FROM order_items
+2026-12-20T03:16:47.653565Z	    9 Query	SELECT SUM(price*quantity) AS bad_total FROM orders_unnormalized
+2026-12-20T03:16:47.653673Z	    9 Query	SELECT SUM(p.price*oi.quantity) AS norm_total FROM order_items oi JOIN products p ON p.product_id=oi.product_id
+2026-12-20T03:16:47.653773Z	    9 Quit	
+2026-12-20T03:16:47.714183Z	   10 Connect	root@localhost on  using Socket
+2026-12-20T03:16:47.714386Z	   10 Query	/*!40100 SET @@SQL_MODE='' */
+2026-12-20T03:16:47.714480Z	   10 Query	/*!40103 SET TIME_ZONE='+00:00' */
+2026-12-20T03:16:47.714625Z	   10 Query	/*!80000 SET SESSION information_schema_stats_expiry=0 */
+2026-12-20T03:16:47.714745Z	   10 Query	SET SESSION NET_READ_TIMEOUT= 86400, SESSION NET_WRITE_TIMEOUT= 86400
+2026-12-20T03:16:47.714871Z	   10 Query	SHOW VARIABLES LIKE 'gtid_mode'
+2026-12-20T03:16:47.717559Z	   10 Query	SELECT LOGFILE_GROUP_NAME, FILE_NAME, TOTAL_EXTENTS, INITIAL_SIZE, ENGINE, EXTRA FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'UNDO LOG' AND FILE_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IS NOT NULL AND LOGFILE_GROUP_NAME IN (SELECT DISTINCT LOGFILE_GROUP_NAME FROM INFORMATION_SCHEMA.FILES WHERE ENGINE = 'ndbcluster' AND FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('norm4_db'))) GROUP BY LOGFILE_GROUP_NAME, FILE_NAME, ENGINE, TOTAL_EXTENTS, INITIAL_SIZE ORDER BY LOGFILE_GROUP_NAME
+2026-12-20T03:16:47.719653Z	   10 Query	SELECT DISTINCT TABLESPACE_NAME, FILE_NAME, LOGFILE_GROUP_NAME, EXTENT_SIZE, INITIAL_SIZE, ENGINE FROM INFORMATION_SCHEMA.FILES WHERE FILE_TYPE = 'DATAFILE' AND TABLESPACE_NAME IN (SELECT DISTINCT TABLESPACE_NAME FROM INFORMATION_SCHEMA.PARTITIONS WHERE TABLE_SCHEMA IN ('norm4_db')) ORDER BY TABLESPACE_NAME, LOGFILE_GROUP_NAME
+2026-12-20T03:16:47.720323Z	   10 Query	SHOW VARIABLES LIKE 'ndbinfo\_version'
+2026-12-20T03:16:47.721469Z	   10 Init DB	norm4_db
+2026-12-20T03:16:47.721534Z	   10 Query	SHOW CREATE DATABASE IF NOT EXISTS `norm4_db`
+2026-12-20T03:16:47.721607Z	   10 Query	show tables
+2026-12-20T03:16:47.722371Z	   10 Query	show table status like 'clients'
+2026-12-20T03:16:47.722884Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.722933Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.722982Z	   10 Query	show create table `clients`
+2026-12-20T03:16:47.723099Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.723160Z	   10 Query	show fields from `clients`
+2026-12-20T03:16:47.723843Z	   10 Query	show fields from `clients`
+2026-12-20T03:16:47.724347Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `clients`
+2026-12-20T03:16:47.724764Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.724890Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.724995Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.725089Z	   10 Query	SHOW TRIGGERS LIKE 'clients'
+2026-12-20T03:16:47.725852Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.725948Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.726022Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'clients'
+2026-12-20T03:16:47.726268Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.726337Z	   10 Query	show table status like 'order\_items'
+2026-12-20T03:16:47.726945Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.727018Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.727067Z	   10 Query	show create table `order_items`
+2026-12-20T03:16:47.727257Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.727356Z	   10 Query	show fields from `order_items`
+2026-12-20T03:16:47.727882Z	   10 Query	show fields from `order_items`
+2026-12-20T03:16:47.728329Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `order_items`
+2026-12-20T03:16:47.728554Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.728646Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.728716Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.728782Z	   10 Query	SHOW TRIGGERS LIKE 'order\_items'
+2026-12-20T03:16:47.729128Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.729188Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.729251Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'order_items'
+2026-12-20T03:16:47.729380Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.729451Z	   10 Query	show table status like 'orders'
+2026-12-20T03:16:47.729977Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.730031Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.730076Z	   10 Query	show create table `orders`
+2026-12-20T03:16:47.730214Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.730275Z	   10 Query	show fields from `orders`
+2026-12-20T03:16:47.730735Z	   10 Query	show fields from `orders`
+2026-12-20T03:16:47.731170Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `orders`
+2026-12-20T03:16:47.731307Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.731381Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.731442Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.731510Z	   10 Query	SHOW TRIGGERS LIKE 'orders'
+2026-12-20T03:16:47.731874Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.731929Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.731989Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'orders'
+2026-12-20T03:16:47.732114Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.732174Z	   10 Query	show table status like 'orders\_unnormalized'
+2026-12-20T03:16:47.732720Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.732801Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.732871Z	   10 Query	show create table `orders_unnormalized`
+2026-12-20T03:16:47.733040Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.733126Z	   10 Query	show fields from `orders_unnormalized`
+2026-12-20T03:16:47.733594Z	   10 Query	show fields from `orders_unnormalized`
+2026-12-20T03:16:47.734060Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `orders_unnormalized`
+2026-12-20T03:16:47.734229Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.734296Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.734353Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.734416Z	   10 Query	SHOW TRIGGERS LIKE 'orders\_unnormalized'
+2026-12-20T03:16:47.734806Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.734863Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.734923Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'orders_unnormalized'
+2026-12-20T03:16:47.735043Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.735106Z	   10 Query	show table status like 'products'
+2026-12-20T03:16:47.735608Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.735662Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.735706Z	   10 Query	show create table `products`
+2026-12-20T03:16:47.735826Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.735885Z	   10 Query	show fields from `products`
+2026-12-20T03:16:47.736358Z	   10 Query	show fields from `products`
+2026-12-20T03:16:47.736925Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `products`
+2026-12-20T03:16:47.737107Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.737202Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.737301Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.737391Z	   10 Query	SHOW TRIGGERS LIKE 'products'
+2026-12-20T03:16:47.737759Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.737851Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.737929Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'products'
+2026-12-20T03:16:47.738068Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.738131Z	   10 Query	show table status like 'representatives'
+2026-12-20T03:16:47.738639Z	   10 Query	SET SQL_QUOTE_SHOW_CREATE=1
+2026-12-20T03:16:47.738693Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.738737Z	   10 Query	show create table `representatives`
+2026-12-20T03:16:47.738861Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.738922Z	   10 Query	show fields from `representatives`
+2026-12-20T03:16:47.739350Z	   10 Query	show fields from `representatives`
+2026-12-20T03:16:47.739795Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `representatives`
+2026-12-20T03:16:47.739927Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.740054Z	   10 Query	use `norm4_db`
+2026-12-20T03:16:47.740166Z	   10 Query	select @@collation_database
+2026-12-20T03:16:47.740257Z	   10 Query	SHOW TRIGGERS LIKE 'representatives'
+2026-12-20T03:16:47.740744Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.740823Z	   10 Query	SET SESSION character_set_results = 'binary'
+2026-12-20T03:16:47.740913Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'norm4_db' AND TABLE_NAME = 'representatives'
+2026-12-20T03:16:47.741062Z	   10 Query	SET SESSION character_set_results = 'utf8mb4'
+2026-12-20T03:16:47.741130Z	   10 Quit	
