@@ -1,0 +1,55 @@
+Unable to find image 'postgres:16-alpine' locally
+16-alpine: Pulling from library/postgres
+0b8a90c2df3c: Pulling fs layer
+a2b870166818: Pulling fs layer
+13b47050507d: Pulling fs layer
+365c3ede7f06: Pulling fs layer
+59224c287858: Pulling fs layer
+a748ab29c343: Pulling fs layer
+f13777ce9bf7: Pulling fs layer
+5cc3e427388f: Pulling fs layer
+eb01f9050cf3: Pulling fs layer
+0b8a90c2df3c: Download complete
+13b47050507d: Download complete
+365c3ede7f06: Download complete
+eb01f9050cf3: Download complete
+a748ab29c343: Download complete
+5cc3e427388f: Download complete
+59224c287858: Download complete
+5cc3e427388f: Pull complete
+a2b870166818: Download complete
+a2b870166818: Pull complete
+365c3ede7f06: Pull complete
+eb01f9050cf3: Pull complete
+833920ac52e1: Download complete
+5915dedcc4b4: Download complete
+f13777ce9bf7: Download complete
+0b8a90c2df3c: Pull complete
+13b47050507d: Pull complete
+a748ab29c343: Pull complete
+59224c287858: Pull complete
+f13777ce9bf7: Pull complete
+Digest: sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
+Status: Downloaded newer image for postgres:16-alpine
+c183ed5b94f813dfb9bba7297c1a660b90d675e325749c2ae566d7b39980f855
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS      NAMES
+c183ed5b94f8   postgres:16-alpine   "docker-entrypoint.s…"   2 seconds ago   Up 2 seconds   5432/tcp   pg-lab
+CREATE TABLE
+INSERT 0 1
+ id | name 
+----+------
+  1 | ok
+(1 row)
+
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2026-12-20 01:03:27.682 UTC [1] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-20 01:03:27.683 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-20 01:03:27.683 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-20 01:03:27.685 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-12-20 01:03:27.690 UTC [63] LOG:  database system was shut down at 2026-12-20 01:03:27 UTC
+2026-12-20 01:03:27.694 UTC [1] LOG:  database system is ready to accept connections
+pg-lab
+pg-lab

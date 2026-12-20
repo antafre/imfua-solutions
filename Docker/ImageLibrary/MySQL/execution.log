@@ -1,0 +1,24 @@
+658eadfa23dc2710045af5c5a63a1bac300a64d7de7f0839e5ac9d2859c73d31
+CONTAINER ID   IMAGE       COMMAND                  CREATED         STATUS         PORTS                 NAMES
+658eadfa23dc   mysql:8.0   "docker-entrypoint.s…"   8 seconds ago   Up 8 seconds   3306/tcp, 33060/tcp   mysql-lab
+mysql: [Warning] Using a password on the command line interface can be insecure.
+Database
+information_schema
+mysql
+performance_schema
+sys
+testdb
+id	name
+1	ok
+
+2026-12-20T01:02:44.977721Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2026-12-20T01:02:44.979316Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.0.46) starting as process 1
+2026-12-20T01:02:44.986410Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-20T01:02:45.181967Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-20T01:02:45.317603Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-20T01:02:45.317657Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-20T01:02:45.320354Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2026-12-20T01:02:45.340087Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2026-12-20T01:02:45.340162Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.0.46'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+mysql-lab
+mysql-lab

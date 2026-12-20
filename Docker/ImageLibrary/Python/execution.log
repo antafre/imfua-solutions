@@ -1,0 +1,21 @@
+Unable to find image 'python:3.12-alpine' locally
+3.12-alpine: Pulling from library/python
+fc31004c6efa: Pulling fs layer
+09147f202fcb: Pulling fs layer
+c6d93be100dd: Pulling fs layer
+09147f202fcb: Download complete
+fc31004c6efa: Download complete
+09147f202fcb: Pull complete
+90a60fc9e94e: Download complete
+c0c9897e37e0: Download complete
+c6d93be100dd: Download complete
+fc31004c6efa: Pull complete
+c6d93be100dd: Pull complete
+Digest: sha256:3ed2b2d6f92e4b4fce1ae0ea0e6759f05799626387ec288962e947565ab7d3dc
+Status: Downloaded newer image for python:3.12-alpine
+Hello from Python in Docker
+5bd97650625598b2a5d3742440d4ee8eb0a032e8768e3078809df7a4877e867e
+Python 3.12.16
+Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with
+python-test
+python-test

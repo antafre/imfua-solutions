@@ -1,0 +1,73 @@
+7ced53549ebaf8cb288a098b49a9532dc1ffe889eebf59b1dda721f4606ff300
+3c43d7f5aada5e1c92e9f1397b451423310c41cc1cac5337b0ba289f33fea1ab
+Unable to find image 'adminer:latest' locally
+latest: Pulling from library/adminer
+9335f8ce29e5: Pulling fs layer
+2dbb2521d220: Pulling fs layer
+b84f989cfdf4: Pulling fs layer
+19339ca5a8a9: Pulling fs layer
+177de08f1222: Pulling fs layer
+0168c132cf92: Pulling fs layer
+ffdc7f5cf2d2: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+6ea6209968cb: Pulling fs layer
+b21f09c88263: Pulling fs layer
+b110df007b8b: Pulling fs layer
+60e132e63adf: Pulling fs layer
+88d03432919e: Pulling fs layer
+e983a79ec16d: Pulling fs layer
+bf242b12bf2a: Pulling fs layer
+4f4fb700ef54: Already exists
+78dd2e462b32: Download complete
+2dbb2521d220: Download complete
+88d03432919e: Download complete
+6ea6209968cb: Download complete
+60e132e63adf: Download complete
+ffdc7f5cf2d2: Download complete
+b21f09c88263: Download complete
+e983a79ec16d: Download complete
+bf242b12bf2a: Download complete
+b110df007b8b: Download complete
+19339ca5a8a9: Download complete
+b84f989cfdf4: Download complete
+0168c132cf92: Download complete
+9335f8ce29e5: Download complete
+b21f09c88263: Pull complete
+bf242b12bf2a: Pull complete
+9335f8ce29e5: Pull complete
+b84f989cfdf4: Pull complete
+2dbb2521d220: Pull complete
+177de08f1222: Download complete
+177de08f1222: Pull complete
+6ea6209968cb: Pull complete
+60e132e63adf: Pull complete
+88d03432919e: Pull complete
+b110df007b8b: Pull complete
+4f4fb700ef54: Pull complete
+e983a79ec16d: Pull complete
+0168c132cf92: Pull complete
+ffdc7f5cf2d2: Pull complete
+19339ca5a8a9: Pull complete
+Digest: sha256:73bc65fbb4867417a71ff7e731aa4d40c390e63aa16b1c978542c0304d2ec92d
+Status: Downloaded newer image for adminer:latest
+f9879961be1458b3919d7eff54e1f419b24d89b9b2f95c2d78527caeb0e26dcb
+CONTAINER ID   IMAGE            COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+f9879961be14   adminer:latest   "entrypoint.sh docke…"   5 seconds ago    Up 4 seconds    0.0.0.0:8084->8080/tcp, [::]:8084->8080/tcp   adminer-lab
+3c43d7f5aada   mysql:8.0        "docker-entrypoint.s…"   20 seconds ago   Up 19 seconds   3306/tcp, 33060/tcp                           mysql-for-adminer
+HTTP/1.1 200 OK
+Date: Sun, 20 Dec 2026 01:05:08 GMT
+Connection: close
+X-Powered-By: PHP/8.6.1
+Set-Cookie: adminer_sid=8b1d62679e73cdc0ef57c347d3216106; path=/; HttpOnly; SameSite=lax
+Set-Cookie: adminer_key=d2adb1af1c893070042a5258a3b44244; path=/; HttpOnly; SameSite=lax
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache
+X-Frame-Options: deny
+X-XSS-Protection: 0
+[Sun Dec 20 01:05:04 2026] PHP 8.6.1 Development Server (http://[::]:8080) started
+[Sun Dec 20 01:05:08 2026] [::ffff:172.18.0.1]:55976 Accepted
+[Sun Dec 20 01:05:08 2026] [::ffff:172.18.0.1]:55976 [200]: HEAD /
+[Sun Dec 20 01:05:08 2026] [::ffff:172.18.0.1]:55976 Closing
+adminer-lab
+mysql-for-adminer
+adminer-net
