@@ -1,0 +1,1325 @@
+time="2026-12-20T06:54:49+03:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [backend internal] load build definition from Dockerfile.backend
+#1 transferring dockerfile: 1.09kB 0.0s done
+#1 DONE 0.1s
+
+#2 [fastapi internal] load build definition from Dockerfile
+#2 transferring dockerfile: 571B done
+#2 DONE 0.1s
+
+#3 [backend internal] load metadata for docker.io/library/node:22-bookworm-slim
+#3 DONE 1.6s
+
+#4 [fastapi internal] load metadata for docker.io/library/python:3.12.7-slim
+#4 DONE 1.6s
+
+#5 [backend internal] load .dockerignore
+#5 transferring context: 246B done
+#5 DONE 0.1s
+
+#6 [fastapi internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.1s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 resolve docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e 0.1s done
+#7 ...
+
+#8 [fastapi internal] load build context
+#8 transferring context: 313.60kB done
+#8 DONE 0.2s
+
+#9 [backend internal] load build context
+#9 transferring context: 1.63MB 0.0s done
+#9 DONE 0.2s
+
+#10 [fastapi 1/7] FROM docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#10 resolve docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d 0.0s done
+#10 DONE 0.4s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 sha256:08f88a020ab2aa499fe1285c8239510cdb62974eefd970cd5acad5a07137210e 448B / 448B 0.2s done
+#7 sha256:9fb583cfce918342f95eb37ced36585d1e619d57753d5866acdebc7b86930e02 0B / 1.71MB 0.2s
+#7 sha256:9fb583cfce918342f95eb37ced36585d1e619d57753d5866acdebc7b86930e02 1.05MB / 1.71MB 2.1s
+#7 sha256:9fb583cfce918342f95eb37ced36585d1e619d57753d5866acdebc7b86930e02 1.71MB / 1.71MB 2.2s done
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 0B / 50.00MB 0.2s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 0B / 28.25MB 0.2s
+#7 sha256:a76610da949385a14f92836dcb9219d93795bf95be19e838f824337ce93202fd 0B / 3.31kB 0.2s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 3.15MB / 28.25MB 1.7s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 5.24MB / 28.25MB 2.3s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 8.39MB / 28.25MB 2.9s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 10.49MB / 28.25MB 3.3s
+#7 sha256:a76610da949385a14f92836dcb9219d93795bf95be19e838f824337ce93202fd 3.31kB / 3.31kB 3.4s done
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 3.15MB / 50.00MB 5.0s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 12.58MB / 28.25MB 4.2s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 14.68MB / 28.25MB 5.0s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 6.29MB / 50.00MB 6.0s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 16.78MB / 28.25MB 5.4s
+#7 ...
+
+#10 [fastapi 1/7] FROM docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#10 sha256:46271edb89aec00565d974118707aaded82928c7ea7cb0a2bcc94b1f17e17e3d 249B / 249B 0.2s done
+#10 sha256:5f86e0092844f78afa84a3b63059ea82e82fa93a28eedde55386370d924e8cf3 13.63MB / 13.63MB 4.1s done
+#10 sha256:5e739003c33414360cf2cec9452e1935b1bfcae79f279c33009bf4c0d5596f52 3.32MB / 3.32MB 3.3s done
+#10 sha256:bc0965b23a04fe7f2d9fb20f597008fcf89891de1c705ffc1c80483a1f098e4f 28.23MB / 28.23MB 9.4s done
+#10 DONE 9.9s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 18.87MB / 28.25MB 6.2s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 9.44MB / 50.00MB 7.2s
+#7 ...
+
+#10 [fastapi 1/7] FROM docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#10 extracting sha256:bc0965b23a04fe7f2d9fb20f597008fcf89891de1c705ffc1c80483a1f098e4f 0.6s done
+#10 DONE 10.5s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 ...
+
+#10 [fastapi 1/7] FROM docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#10 extracting sha256:5e739003c33414360cf2cec9452e1935b1bfcae79f279c33009bf4c0d5596f52 0.1s done
+#10 DONE 10.6s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 20.97MB / 28.25MB 6.8s
+#7 ...
+
+#10 [fastapi 1/7] FROM docker.io/library/python:3.12.7-slim@sha256:60d9996b6a8a3689d36db740b49f4327be3be09a21122bd02fb8895abb38b50d
+#10 extracting sha256:5f86e0092844f78afa84a3b63059ea82e82fa93a28eedde55386370d924e8cf3 0.3s done
+#10 extracting sha256:46271edb89aec00565d974118707aaded82928c7ea7cb0a2bcc94b1f17e17e3d 0.0s done
+#10 DONE 11.0s
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 12.58MB / 50.00MB 8.0s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 23.07MB / 28.25MB 7.5s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 25.17MB / 28.25MB 8.1s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 15.73MB / 50.00MB 9.0s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 27.26MB / 28.25MB 8.9s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 18.87MB / 50.00MB 9.9s
+#7 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 28.25MB / 28.25MB 9.2s done
+#7 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 22.02MB / 50.00MB 10.5s
+#7 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 0.6s done
+#7 extracting sha256:a76610da949385a14f92836dcb9219d93795bf95be19e838f824337ce93202fd 0.0s done
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 26.21MB / 50.00MB 11.0s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 30.41MB / 50.00MB 11.4s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 34.60MB / 50.00MB 11.9s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 37.75MB / 50.00MB 12.3s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 41.94MB / 50.00MB 12.8s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 45.09MB / 50.00MB 13.4s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 49.28MB / 50.00MB 13.8s
+#7 sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 50.00MB / 50.00MB 13.9s done
+#7 extracting sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4
+#7 extracting sha256:3a21b1da1e879122821b091554e5218090a8978a64b42721cc9612e65ef243e4 0.9s done
+#7 DONE 17.9s
+
+#11 [fastapi 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl     && rm -rf /var/lib/apt/lists/*     && pip install --no-cache-dir uv
+#11 0.810 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#11 1.127 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#11 1.444 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#11 1.697 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#11 ...
+
+#7 [backend 1/8] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#7 extracting sha256:9fb583cfce918342f95eb37ced36585d1e619d57753d5866acdebc7b86930e02 0.1s done
+#7 extracting sha256:08f88a020ab2aa499fe1285c8239510cdb62974eefd970cd5acad5a07137210e 0.0s done
+#7 DONE 18.0s
+
+#12 [backend 2/8] WORKDIR /app
+#12 DONE 0.5s
+
+#11 [fastapi 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl     && rm -rf /var/lib/apt/lists/*     && pip install --no-cache-dir uv
+#11 ...
+
+#13 [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends     libnss3     libdbus-1-3     libatk1.0-0     libgbm-dev     libasound2     libxrandr2     libxkbcommon-dev     libxfixes3     libxcomposite1     libxdamage1     libatk-bridge2.0-0     libpango-1.0-0     libcairo2     libcups2     curl     && rm -rf /var/lib/apt/lists/*
+#13 0.359 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#13 0.474 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#13 0.537 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#13 0.597 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#13 2.100 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#13 2.155 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [395 kB]
+#13 2.847 Fetched 9434 kB in 3s (3593 kB/s)
+#13 2.847 Reading package lists...
+#13 3.292 Reading package lists...
+#13 3.744 Building dependency tree...
+#13 3.850 Reading state information...
+#13 3.962 The following additional packages will be installed:
+#13 3.962   at-spi2-common fontconfig fontconfig-config fonts-dejavu-core
+#13 3.962   libasound2-data libatspi2.0-0 libavahi-client3 libavahi-common-data
+#13 3.962   libavahi-common3 libbrotli1 libbsd0 libcurl4 libdatrie1 libdrm-common
+#13 3.962   libdrm2 libexpat1 libfontconfig1 libfreetype6 libfribidi0 libgbm1
+#13 3.962   libglib2.0-0 libgraphite2-3 libgssapi-krb5-2 libharfbuzz0b libk5crypto3
+#13 3.962   libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.5-0 libnghttp2-14 libnspr4
+#13 3.963   libpixman-1-0 libpng16-16 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+#13 3.963   libsqlite3-0 libssh2-1 libssl3 libthai-data libthai0 libwayland-server0
+#13 3.963   libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6
+#13 3.963   libxext6 libxi6 libxkbcommon0 libxrender1 xkb-data
+#13 3.964 Suggested packages:
+#13 3.964   libasound2-plugins alsa-utils cups-common low-memory-monitor krb5-doc
+#13 3.964   krb5-user
+#13 3.964 Recommended packages:
+#13 3.964   alsa-ucm-conf alsa-topology-conf at-spi2-core ca-certificates dbus
+#13 3.964   libglib2.0-data shared-mime-info xdg-user-dirs krb5-locales libldap-common
+#13 3.964   publicsuffix libsasl2-modules
+#13 4.207 The following NEW packages will be installed:
+#13 4.207   at-spi2-common curl fontconfig fontconfig-config fonts-dejavu-core
+#13 4.207   libasound2 libasound2-data libatk-bridge2.0-0 libatk1.0-0 libatspi2.0-0
+#13 4.207   libavahi-client3 libavahi-common-data libavahi-common3 libbrotli1 libbsd0
+#13 4.207   libcairo2 libcups2 libcurl4 libdatrie1 libdbus-1-3 libdrm-common libdrm2
+#13 4.207   libexpat1 libfontconfig1 libfreetype6 libfribidi0 libgbm-dev libgbm1
+#13 4.207   libglib2.0-0 libgraphite2-3 libgssapi-krb5-2 libharfbuzz0b libk5crypto3
+#13 4.208   libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.5-0 libnghttp2-14 libnspr4
+#13 4.208   libnss3 libpango-1.0-0 libpixman-1-0 libpng16-16 libpsl5 librtmp1 libsasl2-2
+#13 4.208   libsasl2-modules-db libsqlite3-0 libssh2-1 libssl3 libthai-data libthai0
+#13 4.208   libwayland-server0 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0
+#13 4.208   libxcb1 libxcomposite1 libxdamage1 libxdmcp6 libxext6 libxfixes3 libxi6
+#13 4.208   libxkbcommon-dev libxkbcommon0 libxrandr2 libxrender1 xkb-data
+#13 4.302 0 upgraded, 70 newly installed, 0 to remove and 0 not upgraded.
+#13 4.302 Need to get 18.9 MB of archives.
+#13 4.302 After this operation, 54.4 MB of additional disk space will be used.
+#13 4.302 Get:1 http://deb.debian.org/debian bookworm/main amd64 at-spi2-common all 2.46.0-5 [162 kB]
+#13 4.386 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+#13 4.439 Get:3 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+#13 4.453 Get:4 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+#13 4.474 Get:5 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+#13 4.476 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#13 4.974 Get:7 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+#13 5.043 Get:8 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+#13 5.072 Get:9 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+#13 5.076 Get:10 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+#13 5.089 Get:11 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+#13 5.125 Get:12 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+#13 5.140 Get:13 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+#13 5.149 Get:14 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#13 5.160 Get:15 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+#13 5.202 Get:16 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+#13 5.272 Get:17 http://deb.debian.org/debian bookworm/main amd64 curl amd64 7.88.1-10+deb12u15 [316 kB]
+#13 5.333 Get:18 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u6 [111 kB]
+#13 5.343 Get:19 http://deb.debian.org/debian-security bookworm-security/main amd64 libpng16-16 amd64 1.6.39-2+deb12u6 [277 kB]
+#13 5.392 Get:20 http://deb.debian.org/debian bookworm/main amd64 libfreetype6 amd64 2.12.1+dfsg-5+deb12u4 [398 kB]
+#13 5.461 Get:21 http://deb.debian.org/debian bookworm/main amd64 fonts-dejavu-core all 2.37-6 [1068 kB]
+#13 5.640 Get:22 http://deb.debian.org/debian bookworm/main amd64 fontconfig-config amd64 2.14.1-4 [315 kB]
+#13 5.708 Get:23 http://deb.debian.org/debian bookworm/main amd64 libfontconfig1 amd64 2.14.1-4 [386 kB]
+#13 5.754 Get:24 http://deb.debian.org/debian bookworm/main amd64 fontconfig amd64 2.14.1-4 [449 kB]
+#13 5.845 Get:25 http://deb.debian.org/debian bookworm/main amd64 libasound2-data all 1.2.8-1 [20.5 kB]
+#13 5.849 Get:26 http://deb.debian.org/debian bookworm/main amd64 libasound2 amd64 1.2.8-1+b1 [362 kB]
+#13 5.906 Get:27 http://deb.debian.org/debian bookworm/main amd64 libglib2.0-0 amd64 2.74.6-2+deb12u9 [1403 kB]
+#13 6.103 Get:28 http://deb.debian.org/debian bookworm/main amd64 libatk1.0-0 amd64 2.46.0-5 [49.6 kB]
+#13 6.108 Get:29 http://deb.debian.org/debian-security bookworm-security/main amd64 libdbus-1-3 amd64 1.14.10-1~deb12u2 [202 kB]
+#13 6.138 Get:30 http://deb.debian.org/debian bookworm/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
+#13 6.139 Get:31 http://deb.debian.org/debian bookworm/main amd64 libbsd0 amd64 0.11.7-2 [117 kB]
+#13 6.153 Get:32 http://deb.debian.org/debian bookworm/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
+#13 6.155 Get:33 http://deb.debian.org/debian bookworm/main amd64 libxcb1 amd64 1.15-1 [144 kB]
+#13 6.175 Get:34 http://deb.debian.org/debian bookworm/main amd64 libx11-data all 2:1.8.4-2+deb12u2 [292 kB]
+#13 6.214 Get:35 http://deb.debian.org/debian bookworm/main amd64 libx11-6 amd64 2:1.8.4-2+deb12u2 [760 kB]
+#13 6.356 Get:36 http://deb.debian.org/debian bookworm/main amd64 libxext6 amd64 2:1.3.4-1+b1 [52.9 kB]
+#13 6.476 Get:37 http://deb.debian.org/debian bookworm/main amd64 libxi6 amd64 2:1.8-1+b1 [84.2 kB]
+#13 6.480 Get:38 http://deb.debian.org/debian bookworm/main amd64 libatspi2.0-0 amd64 2.46.0-5 [75.4 kB]
+#13 6.487 Get:39 http://deb.debian.org/debian bookworm/main amd64 libatk-bridge2.0-0 amd64 2.46.0-5 [64.6 kB]
+#13 6.491 Get:40 http://deb.debian.org/debian bookworm/main amd64 libavahi-common-data amd64 0.8-10+deb12u1 [107 kB]
+#13 6.496 Get:41 http://deb.debian.org/debian bookworm/main amd64 libavahi-common3 amd64 0.8-10+deb12u1 [42.1 kB]
+#13 6.500 Get:42 http://deb.debian.org/debian bookworm/main amd64 libavahi-client3 amd64 0.8-10+deb12u1 [45.8 kB]
+#13 6.502 Get:43 http://deb.debian.org/debian bookworm/main amd64 libpixman-1-0 amd64 0.42.2-1 [546 kB]
+#13 6.661 Get:44 http://deb.debian.org/debian bookworm/main amd64 libxcb-render0 amd64 1.15-1 [115 kB]
+#13 6.664 Get:45 http://deb.debian.org/debian bookworm/main amd64 libxcb-shm0 amd64 1.15-1 [105 kB]
+#13 6.666 Get:46 http://deb.debian.org/debian bookworm/main amd64 libxrender1 amd64 1:0.9.10-1.1 [33.2 kB]
+#13 6.667 Get:47 http://deb.debian.org/debian bookworm/main amd64 libcairo2 amd64 1.16.0-7 [575 kB]
+#13 6.679 Get:48 http://deb.debian.org/debian-security bookworm-security/main amd64 libcups2 amd64 2.4.2-3+deb12u11 [246 kB]
+#13 6.705 Get:49 http://deb.debian.org/debian bookworm/main amd64 libdatrie1 amd64 0.2.13-2+b1 [43.3 kB]
+#13 6.713 Get:50 http://deb.debian.org/debian bookworm/main amd64 libdrm-common all 2.4.114-1 [7112 B]
+#13 6.713 Get:51 http://deb.debian.org/debian bookworm/main amd64 libdrm2 amd64 2.4.114-1+b1 [37.5 kB]
+#13 6.717 Get:52 http://deb.debian.org/debian bookworm/main amd64 libfribidi0 amd64 1.0.8-2.1 [65.0 kB]
+#13 6.760 Get:53 http://deb.debian.org/debian bookworm/main amd64 libwayland-server0 amd64 1.21.0-1 [35.9 kB]
+#13 6.767 Get:54 http://deb.debian.org/debian bookworm/main amd64 libgbm1 amd64 22.3.6-1+deb12u2 [38.1 kB]
+#13 6.772 Get:55 http://deb.debian.org/debian bookworm/main amd64 libgbm-dev amd64 22.3.6-1+deb12u2 [18.5 kB]
+#13 6.773 Get:56 http://deb.debian.org/debian bookworm/main amd64 libgraphite2-3 amd64 1.3.14-1+deb12u1 [74.6 kB]
+#13 6.782 Get:57 http://deb.debian.org/debian bookworm/main amd64 libharfbuzz0b amd64 6.0.0+dfsg-3 [1945 kB]
+#13 7.100 Get:58 http://deb.debian.org/debian bookworm/main amd64 libnspr4 amd64 2:4.35-1 [113 kB]
+#13 7.102 Get:59 http://deb.debian.org/debian bookworm/main amd64 libsqlite3-0 amd64 3.40.1-2+deb12u2 [839 kB]
+#13 7.137 Get:60 http://deb.debian.org/debian-security bookworm-security/main amd64 libnss3 amd64 2:3.87.1-1+deb12u4 [1331 kB]
+#13 7.463 Get:61 http://deb.debian.org/debian bookworm/main amd64 libthai-data all 0.1.29-1 [176 kB]
+#13 7.466 Get:62 http://deb.debian.org/debian bookworm/main amd64 libthai0 amd64 0.1.29-1 [57.5 kB]
+#13 7.466 Get:63 http://deb.debian.org/debian bookworm/main amd64 libpango-1.0-0 amd64 1.50.12+ds-1 [212 kB]
+#13 7.476 Get:64 http://deb.debian.org/debian bookworm/main amd64 libxcomposite1 amd64 1:0.4.5-1 [16.6 kB]
+#13 7.476 Get:65 http://deb.debian.org/debian bookworm/main amd64 libxdamage1 amd64 1:1.1.6-1 [15.1 kB]
+#13 7.643 Get:66 http://deb.debian.org/debian bookworm/main amd64 libxfixes3 amd64 1:6.0.0-2 [22.7 kB]
+#13 7.643 Get:67 http://deb.debian.org/debian bookworm/main amd64 xkb-data all 2.35.1-1 [764 kB]
+#13 7.666 Get:68 http://deb.debian.org/debian bookworm/main amd64 libxkbcommon0 amd64 1.5.0-1 [106 kB]
+#13 7.711 Get:69 http://deb.debian.org/debian bookworm/main amd64 libxkbcommon-dev amd64 1.5.0-1 [51.0 kB]
+#13 7.712 Get:70 http://deb.debian.org/debian bookworm/main amd64 libxrandr2 amd64 2:1.5.2-2+b1 [39.2 kB]
+#13 7.853 debconf: delaying package configuration, since apt-utils is not installed
+#13 7.884 Fetched 18.9 MB in 4s (5338 kB/s)
+#13 7.909 Selecting previously unselected package at-spi2-common.
+#13 7.909 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6096 files and directories currently installed.)
+#13 7.913 Preparing to unpack .../00-at-spi2-common_2.46.0-5_all.deb ...
+#13 7.923 Unpacking at-spi2-common (2.46.0-5) ...
+#13 8.002 Selecting previously unselected package libbrotli1:amd64.
+#13 8.003 Preparing to unpack .../01-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
+#13 8.020 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#13 8.095 Selecting previously unselected package libkrb5support0:amd64.
+#13 8.096 Preparing to unpack .../02-libkrb5support0_1.20.1-2+deb12u5_amd64.deb ...
+#13 8.104 Unpacking libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#13 8.166 Selecting previously unselected package libk5crypto3:amd64.
+#13 8.167 Preparing to unpack .../03-libk5crypto3_1.20.1-2+deb12u5_amd64.deb ...
+#13 8.177 Unpacking libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#13 8.242 Selecting previously unselected package libkeyutils1:amd64.
+#13 8.243 Preparing to unpack .../04-libkeyutils1_1.6.3-2_amd64.deb ...
+#13 8.252 Unpacking libkeyutils1:amd64 (1.6.3-2) ...
+#13 8.314 Selecting previously unselected package libssl3:amd64.
+#13 8.314 Preparing to unpack .../05-libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#13 8.323 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#13 8.479 Selecting previously unselected package libkrb5-3:amd64.
+#13 8.479 Preparing to unpack .../06-libkrb5-3_1.20.1-2+deb12u5_amd64.deb ...
+#13 8.489 Unpacking libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#13 8.577 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#13 8.577 Preparing to unpack .../07-libgssapi-krb5-2_1.20.1-2+deb12u5_amd64.deb ...
+#13 8.586 Unpacking libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#13 8.640 Selecting previously unselected package libsasl2-modules-db:amd64.
+#13 8.641 Preparing to unpack .../08-libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#13 8.650 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#13 8.710 Selecting previously unselected package libsasl2-2:amd64.
+#13 8.711 Preparing to unpack .../09-libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#13 8.720 Unpacking libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#13 8.787 Selecting previously unselected package libldap-2.5-0:amd64.
+#13 8.788 Preparing to unpack .../10-libldap-2.5-0_2.5.13+dfsg-5_amd64.deb ...
+#13 8.797 Unpacking libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#13 8.869 Selecting previously unselected package libnghttp2-14:amd64.
+#13 8.870 Preparing to unpack .../11-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+#13 8.878 Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#13 8.943 Selecting previously unselected package libpsl5:amd64.
+#13 8.944 Preparing to unpack .../12-libpsl5_0.21.2-1_amd64.deb ...
+#13 8.953 Unpacking libpsl5:amd64 (0.21.2-1) ...
+#13 9.020 Selecting previously unselected package librtmp1:amd64.
+#13 9.021 Preparing to unpack .../13-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+#13 9.032 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#13 9.104 Selecting previously unselected package libssh2-1:amd64.
+#13 9.105 Preparing to unpack .../14-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+#13 9.114 Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#13 9.187 Selecting previously unselected package libcurl4:amd64.
+#13 9.188 Preparing to unpack .../15-libcurl4_7.88.1-10+deb12u15_amd64.deb ...
+#13 9.196 Unpacking libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#13 9.261 Selecting previously unselected package curl.
+#13 9.262 Preparing to unpack .../16-curl_7.88.1-10+deb12u15_amd64.deb ...
+#13 9.271 Unpacking curl (7.88.1-10+deb12u15) ...
+#13 9.339 Selecting previously unselected package libexpat1:amd64.
+#13 9.340 Preparing to unpack .../17-libexpat1_2.5.0-1+deb12u6_amd64.deb ...
+#13 9.348 Unpacking libexpat1:amd64 (2.5.0-1+deb12u6) ...
+#13 9.405 Selecting previously unselected package libpng16-16:amd64.
+#13 9.406 Preparing to unpack .../18-libpng16-16_1.6.39-2+deb12u6_amd64.deb ...
+#13 9.413 Unpacking libpng16-16:amd64 (1.6.39-2+deb12u6) ...
+#13 9.474 Selecting previously unselected package libfreetype6:amd64.
+#13 9.475 Preparing to unpack .../19-libfreetype6_2.12.1+dfsg-5+deb12u4_amd64.deb ...
+#13 9.482 Unpacking libfreetype6:amd64 (2.12.1+dfsg-5+deb12u4) ...
+#13 9.550 Selecting previously unselected package fonts-dejavu-core.
+#13 9.551 Preparing to unpack .../20-fonts-dejavu-core_2.37-6_all.deb ...
+#13 9.559 Unpacking fonts-dejavu-core (2.37-6) ...
+#13 9.685 Selecting previously unselected package fontconfig-config.
+#13 9.686 Preparing to unpack .../21-fontconfig-config_2.14.1-4_amd64.deb ...
+#13 9.773 Unpacking fontconfig-config (2.14.1-4) ...
+#13 9.833 Selecting previously unselected package libfontconfig1:amd64.
+#13 9.834 Preparing to unpack .../22-libfontconfig1_2.14.1-4_amd64.deb ...
+#13 9.842 Unpacking libfontconfig1:amd64 (2.14.1-4) ...
+#13 9.903 Selecting previously unselected package fontconfig.
+#13 9.904 Preparing to unpack .../23-fontconfig_2.14.1-4_amd64.deb ...
+#13 9.911 Unpacking fontconfig (2.14.1-4) ...
+#13 9.967 Selecting previously unselected package libasound2-data.
+#13 9.968 Preparing to unpack .../24-libasound2-data_1.2.8-1_all.deb ...
+#13 9.976 Unpacking libasound2-data (1.2.8-1) ...
+#13 10.03 Selecting previously unselected package libasound2:amd64.
+#13 10.03 Preparing to unpack .../25-libasound2_1.2.8-1+b1_amd64.deb ...
+#13 10.04 Unpacking libasound2:amd64 (1.2.8-1+b1) ...
+#13 10.13 Selecting previously unselected package libglib2.0-0:amd64.
+#13 10.13 Preparing to unpack .../26-libglib2.0-0_2.74.6-2+deb12u9_amd64.deb ...
+#13 10.14 Unpacking libglib2.0-0:amd64 (2.74.6-2+deb12u9) ...
+#13 10.27 Selecting previously unselected package libatk1.0-0:amd64.
+#13 10.27 Preparing to unpack .../27-libatk1.0-0_2.46.0-5_amd64.deb ...
+#13 10.28 Unpacking libatk1.0-0:amd64 (2.46.0-5) ...
+#13 10.33 Selecting previously unselected package libdbus-1-3:amd64.
+#13 10.34 Preparing to unpack .../28-libdbus-1-3_1.14.10-1~deb12u2_amd64.deb ...
+#13 10.34 Unpacking libdbus-1-3:amd64 (1.14.10-1~deb12u2) ...
+#13 10.41 Selecting previously unselected package libxau6:amd64.
+#13 10.41 Preparing to unpack .../29-libxau6_1%3a1.0.9-1_amd64.deb ...
+#13 10.41 Unpacking libxau6:amd64 (1:1.0.9-1) ...
+#13 10.46 Selecting previously unselected package libbsd0:amd64.
+#13 10.47 Preparing to unpack .../30-libbsd0_0.11.7-2_amd64.deb ...
+#13 10.47 Unpacking libbsd0:amd64 (0.11.7-2) ...
+#13 10.53 Selecting previously unselected package libxdmcp6:amd64.
+#13 10.53 Preparing to unpack .../31-libxdmcp6_1%3a1.1.2-3_amd64.deb ...
+#13 10.54 Unpacking libxdmcp6:amd64 (1:1.1.2-3) ...
+#13 10.59 Selecting previously unselected package libxcb1:amd64.
+#13 10.60 Preparing to unpack .../32-libxcb1_1.15-1_amd64.deb ...
+#13 10.69 Unpacking libxcb1:amd64 (1.15-1) ...
+#13 ...
+
+#11 [fastapi 2/7] RUN apt-get update && apt-get install -y --no-install-recommends curl     && rm -rf /var/lib/apt/lists/*     && pip install --no-cache-dir uv
+#11 8.747 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#11 8.844 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [395 kB]
+#11 9.473 Fetched 9434 kB in 9s (1027 kB/s)
+#11 9.473 Reading package lists...
+#11 9.914 Reading package lists...
+#11 10.34 Building dependency tree...
+#11 10.44 Reading state information...
+#11 10.54 The following additional packages will be installed:
+#11 10.54   libbrotli1 libcurl4 libldap-2.5-0 libnghttp2-14 libpsl5 librtmp1 libsasl2-2
+#11 10.54   libsasl2-modules-db libssh2-1
+#11 10.54 Recommended packages:
+#11 10.54   libldap-common publicsuffix libsasl2-modules
+#11 10.59 The following NEW packages will be installed:
+#11 10.59   curl libbrotli1 libcurl4 libldap-2.5-0 libnghttp2-14 libpsl5 librtmp1
+#11 10.59   libsasl2-2 libsasl2-modules-db libssh2-1
+#11 10.68 0 upgraded, 10 newly installed, 0 to remove and 53 not upgraded.
+#11 10.68 Need to get 1614 kB of archives.
+#11 10.68 After this operation, 3813 kB of additional disk space will be used.
+#11 10.68 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+#11 10.82 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+#11 10.87 Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+#11 10.87 Get:4 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+#11 10.90 Get:5 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+#11 10.91 Get:6 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+#11 10.91 Get:7 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#11 10.91 Get:8 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+#11 10.94 Get:9 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+#11 11.00 Get:10 http://deb.debian.org/debian bookworm/main amd64 curl amd64 7.88.1-10+deb12u15 [316 kB]
+#11 11.13 debconf: delaying package configuration, since apt-utils is not installed
+#11 11.16 Fetched 1614 kB in 0s (3781 kB/s)
+#11 11.20 Selecting previously unselected package libbrotli1:amd64.
+#11 11.20 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6686 files and directories currently installed.)
+#11 11.21 Preparing to unpack .../0-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
+#11 11.23 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#11 11.29 Selecting previously unselected package libsasl2-modules-db:amd64.
+#11 11.29 Preparing to unpack .../1-libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#11 11.30 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#11 11.36 Selecting previously unselected package libsasl2-2:amd64.
+#11 11.36 Preparing to unpack .../2-libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb ...
+#11 11.37 Unpacking libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#11 11.44 Selecting previously unselected package libldap-2.5-0:amd64.
+#11 11.44 Preparing to unpack .../3-libldap-2.5-0_2.5.13+dfsg-5_amd64.deb ...
+#11 11.45 Unpacking libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#11 11.52 Selecting previously unselected package libnghttp2-14:amd64.
+#11 11.52 Preparing to unpack .../4-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+#11 11.53 Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#11 11.60 Selecting previously unselected package libpsl5:amd64.
+#11 11.60 Preparing to unpack .../5-libpsl5_0.21.2-1_amd64.deb ...
+#11 11.60 Unpacking libpsl5:amd64 (0.21.2-1) ...
+#11 11.67 Selecting previously unselected package librtmp1:amd64.
+#11 11.67 Preparing to unpack .../6-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+#11 11.68 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#11 11.75 Selecting previously unselected package libssh2-1:amd64.
+#11 11.75 Preparing to unpack .../7-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+#11 11.76 Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#11 11.83 Selecting previously unselected package libcurl4:amd64.
+#11 11.83 Preparing to unpack .../8-libcurl4_7.88.1-10+deb12u15_amd64.deb ...
+#11 11.84 Unpacking libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#11 11.92 Selecting previously unselected package curl.
+#11 11.92 Preparing to unpack .../9-curl_7.88.1-10+deb12u15_amd64.deb ...
+#11 11.93 Unpacking curl (7.88.1-10+deb12u15) ...
+#11 12.01 Setting up libpsl5:amd64 (0.21.2-1) ...
+#11 12.03 Setting up libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#11 12.06 Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#11 12.09 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#11 12.12 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#11 12.15 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#11 12.18 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#11 12.20 Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#11 12.23 Setting up libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#11 12.26 Setting up curl (7.88.1-10+deb12u15) ...
+#11 12.28 Processing triggers for libc-bin (2.36-9+deb12u9) ...
+#11 14.48 Collecting uv
+#11 14.66   Downloading uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+#11 14.82 Downloading uv-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (17.8 MB)
+#11 17.41    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.8/17.8 MB 7.6 MB/s eta 0:00:00
+#11 17.43 Installing collected packages: uv
+#11 17.66 Successfully installed uv-0.14.0
+#11 17.66 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#11 17.93 
+#11 17.93 [notice] A new release of pip is available: 24.2 -> 26.3.1
+#11 17.93 [notice] To update, run: pip install --upgrade pip
+#11 DONE 18.1s
+
+#14 [fastapi 3/7] WORKDIR /app
+#14 DONE 0.1s
+
+#13 [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends     libnss3     libdbus-1-3     libatk1.0-0     libgbm-dev     libasound2     libxrandr2     libxkbcommon-dev     libxfixes3     libxcomposite1     libxdamage1     libatk-bridge2.0-0     libpango-1.0-0     libcairo2     libcups2     curl     && rm -rf /var/lib/apt/lists/*
+#13 10.76 Selecting previously unselected package libx11-data.
+#13 10.77 Preparing to unpack .../33-libx11-data_2%3a1.8.4-2+deb12u2_all.deb ...
+#13 10.78 Unpacking libx11-data (2:1.8.4-2+deb12u2) ...
+#13 ...
+
+#15 [fastapi 4/7] COPY pyproject.toml uv.lock ./
+#15 DONE 0.1s
+
+#13 [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends     libnss3     libdbus-1-3     libatk1.0-0     libgbm-dev     libasound2     libxrandr2     libxkbcommon-dev     libxfixes3     libxcomposite1     libxdamage1     libatk-bridge2.0-0     libpango-1.0-0     libcairo2     libcups2     curl     && rm -rf /var/lib/apt/lists/*
+#13 10.89 Selecting previously unselected package libx11-6:amd64.
+#13 10.89 Preparing to unpack .../34-libx11-6_2%3a1.8.4-2+deb12u2_amd64.deb ...
+#13 10.90 Unpacking libx11-6:amd64 (2:1.8.4-2+deb12u2) ...
+#13 11.01 Selecting previously unselected package libxext6:amd64.
+#13 11.02 Preparing to unpack .../35-libxext6_2%3a1.3.4-1+b1_amd64.deb ...
+#13 11.03 Unpacking libxext6:amd64 (2:1.3.4-1+b1) ...
+#13 11.09 Selecting previously unselected package libxi6:amd64.
+#13 11.09 Preparing to unpack .../36-libxi6_2%3a1.8-1+b1_amd64.deb ...
+#13 11.10 Unpacking libxi6:amd64 (2:1.8-1+b1) ...
+#13 11.16 Selecting previously unselected package libatspi2.0-0:amd64.
+#13 11.16 Preparing to unpack .../37-libatspi2.0-0_2.46.0-5_amd64.deb ...
+#13 11.17 Unpacking libatspi2.0-0:amd64 (2.46.0-5) ...
+#13 11.23 Selecting previously unselected package libatk-bridge2.0-0:amd64.
+#13 11.24 Preparing to unpack .../38-libatk-bridge2.0-0_2.46.0-5_amd64.deb ...
+#13 11.24 Unpacking libatk-bridge2.0-0:amd64 (2.46.0-5) ...
+#13 11.29 Selecting previously unselected package libavahi-common-data:amd64.
+#13 11.30 Preparing to unpack .../39-libavahi-common-data_0.8-10+deb12u1_amd64.deb ...
+#13 11.30 Unpacking libavahi-common-data:amd64 (0.8-10+deb12u1) ...
+#13 11.36 Selecting previously unselected package libavahi-common3:amd64.
+#13 11.36 Preparing to unpack .../40-libavahi-common3_0.8-10+deb12u1_amd64.deb ...
+#13 11.37 Unpacking libavahi-common3:amd64 (0.8-10+deb12u1) ...
+#13 11.42 Selecting previously unselected package libavahi-client3:amd64.
+#13 11.43 Preparing to unpack .../41-libavahi-client3_0.8-10+deb12u1_amd64.deb ...
+#13 11.43 Unpacking libavahi-client3:amd64 (0.8-10+deb12u1) ...
+#13 11.49 Selecting previously unselected package libpixman-1-0:amd64.
+#13 11.49 Preparing to unpack .../42-libpixman-1-0_0.42.2-1_amd64.deb ...
+#13 11.50 Unpacking libpixman-1-0:amd64 (0.42.2-1) ...
+#13 11.58 Selecting previously unselected package libxcb-render0:amd64.
+#13 11.58 Preparing to unpack .../43-libxcb-render0_1.15-1_amd64.deb ...
+#13 11.59 Unpacking libxcb-render0:amd64 (1.15-1) ...
+#13 11.65 Selecting previously unselected package libxcb-shm0:amd64.
+#13 11.65 Preparing to unpack .../44-libxcb-shm0_1.15-1_amd64.deb ...
+#13 11.66 Unpacking libxcb-shm0:amd64 (1.15-1) ...
+#13 11.72 Selecting previously unselected package libxrender1:amd64.
+#13 11.72 Preparing to unpack .../45-libxrender1_1%3a0.9.10-1.1_amd64.deb ...
+#13 11.73 Unpacking libxrender1:amd64 (1:0.9.10-1.1) ...
+#13 11.78 Selecting previously unselected package libcairo2:amd64.
+#13 11.78 Preparing to unpack .../46-libcairo2_1.16.0-7_amd64.deb ...
+#13 11.79 Unpacking libcairo2:amd64 (1.16.0-7) ...
+#13 11.87 Selecting previously unselected package libcups2:amd64.
+#13 11.87 Preparing to unpack .../47-libcups2_2.4.2-3+deb12u11_amd64.deb ...
+#13 11.88 Unpacking libcups2:amd64 (2.4.2-3+deb12u11) ...
+#13 11.95 Selecting previously unselected package libdatrie1:amd64.
+#13 11.95 Preparing to unpack .../48-libdatrie1_0.2.13-2+b1_amd64.deb ...
+#13 11.96 Unpacking libdatrie1:amd64 (0.2.13-2+b1) ...
+#13 12.01 Selecting previously unselected package libdrm-common.
+#13 12.01 Preparing to unpack .../49-libdrm-common_2.4.114-1_all.deb ...
+#13 12.02 Unpacking libdrm-common (2.4.114-1) ...
+#13 12.08 Selecting previously unselected package libdrm2:amd64.
+#13 12.08 Preparing to unpack .../50-libdrm2_2.4.114-1+b1_amd64.deb ...
+#13 12.09 Unpacking libdrm2:amd64 (2.4.114-1+b1) ...
+#13 12.14 Selecting previously unselected package libfribidi0:amd64.
+#13 12.14 Preparing to unpack .../51-libfribidi0_1.0.8-2.1_amd64.deb ...
+#13 12.15 Unpacking libfribidi0:amd64 (1.0.8-2.1) ...
+#13 12.21 Selecting previously unselected package libwayland-server0:amd64.
+#13 12.21 Preparing to unpack .../52-libwayland-server0_1.21.0-1_amd64.deb ...
+#13 12.22 Unpacking libwayland-server0:amd64 (1.21.0-1) ...
+#13 12.28 Selecting previously unselected package libgbm1:amd64.
+#13 12.28 Preparing to unpack .../53-libgbm1_22.3.6-1+deb12u2_amd64.deb ...
+#13 12.29 Unpacking libgbm1:amd64 (22.3.6-1+deb12u2) ...
+#13 12.35 Selecting previously unselected package libgbm-dev:amd64.
+#13 12.35 Preparing to unpack .../54-libgbm-dev_22.3.6-1+deb12u2_amd64.deb ...
+#13 12.36 Unpacking libgbm-dev:amd64 (22.3.6-1+deb12u2) ...
+#13 12.42 Selecting previously unselected package libgraphite2-3:amd64.
+#13 12.42 Preparing to unpack .../55-libgraphite2-3_1.3.14-1+deb12u1_amd64.deb ...
+#13 12.43 Unpacking libgraphite2-3:amd64 (1.3.14-1+deb12u1) ...
+#13 12.48 Selecting previously unselected package libharfbuzz0b:amd64.
+#13 12.48 Preparing to unpack .../56-libharfbuzz0b_6.0.0+dfsg-3_amd64.deb ...
+#13 12.49 Unpacking libharfbuzz0b:amd64 (6.0.0+dfsg-3) ...
+#13 12.57 Selecting previously unselected package libnspr4:amd64.
+#13 12.57 Preparing to unpack .../57-libnspr4_2%3a4.35-1_amd64.deb ...
+#13 12.58 Unpacking libnspr4:amd64 (2:4.35-1) ...
+#13 12.65 Selecting previously unselected package libsqlite3-0:amd64.
+#13 12.65 Preparing to unpack .../58-libsqlite3-0_3.40.1-2+deb12u2_amd64.deb ...
+#13 12.65 Unpacking libsqlite3-0:amd64 (3.40.1-2+deb12u2) ...
+#13 12.74 Selecting previously unselected package libnss3:amd64.
+#13 12.74 Preparing to unpack .../59-libnss3_2%3a3.87.1-1+deb12u4_amd64.deb ...
+#13 12.75 Unpacking libnss3:amd64 (2:3.87.1-1+deb12u4) ...
+#13 12.87 Selecting previously unselected package libthai-data.
+#13 12.87 Preparing to unpack .../60-libthai-data_0.1.29-1_all.deb ...
+#13 12.88 Unpacking libthai-data (0.1.29-1) ...
+#13 12.95 Selecting previously unselected package libthai0:amd64.
+#13 12.95 Preparing to unpack .../61-libthai0_0.1.29-1_amd64.deb ...
+#13 12.96 Unpacking libthai0:amd64 (0.1.29-1) ...
+#13 13.02 Selecting previously unselected package libpango-1.0-0:amd64.
+#13 13.02 Preparing to unpack .../62-libpango-1.0-0_1.50.12+ds-1_amd64.deb ...
+#13 13.03 Unpacking libpango-1.0-0:amd64 (1.50.12+ds-1) ...
+#13 13.10 Selecting previously unselected package libxcomposite1:amd64.
+#13 13.10 Preparing to unpack .../63-libxcomposite1_1%3a0.4.5-1_amd64.deb ...
+#13 13.11 Unpacking libxcomposite1:amd64 (1:0.4.5-1) ...
+#13 13.16 Selecting previously unselected package libxdamage1:amd64.
+#13 13.16 Preparing to unpack .../64-libxdamage1_1%3a1.1.6-1_amd64.deb ...
+#13 13.17 Unpacking libxdamage1:amd64 (1:1.1.6-1) ...
+#13 13.23 Selecting previously unselected package libxfixes3:amd64.
+#13 13.23 Preparing to unpack .../65-libxfixes3_1%3a6.0.0-2_amd64.deb ...
+#13 13.23 Unpacking libxfixes3:amd64 (1:6.0.0-2) ...
+#13 13.28 Selecting previously unselected package xkb-data.
+#13 13.28 Preparing to unpack .../66-xkb-data_2.35.1-1_all.deb ...
+#13 13.29 Unpacking xkb-data (2.35.1-1) ...
+#13 13.40 Selecting previously unselected package libxkbcommon0:amd64.
+#13 13.40 Preparing to unpack .../67-libxkbcommon0_1.5.0-1_amd64.deb ...
+#13 13.41 Unpacking libxkbcommon0:amd64 (1.5.0-1) ...
+#13 13.47 Selecting previously unselected package libxkbcommon-dev:amd64.
+#13 13.47 Preparing to unpack .../68-libxkbcommon-dev_1.5.0-1_amd64.deb ...
+#13 13.48 Unpacking libxkbcommon-dev:amd64 (1.5.0-1) ...
+#13 13.54 Selecting previously unselected package libxrandr2:amd64.
+#13 13.54 Preparing to unpack .../69-libxrandr2_2%3a1.5.2-2+b1_amd64.deb ...
+#13 13.55 Unpacking libxrandr2:amd64 (2:1.5.2-2+b1) ...
+#13 13.61 Setting up libexpat1:amd64 (2.5.0-1+deb12u6) ...
+#13 13.63 Setting up libgraphite2-3:amd64 (1.3.14-1+deb12u1) ...
+#13 13.66 Setting up libpixman-1-0:amd64 (0.42.2-1) ...
+#13 13.68 Setting up libwayland-server0:amd64 (1.21.0-1) ...
+#13 13.70 Setting up libxau6:amd64 (1:1.0.9-1) ...
+#13 13.73 Setting up libkeyutils1:amd64 (1.6.3-2) ...
+#13 13.75 Setting up libpsl5:amd64 (0.21.2-1) ...
+#13 13.77 Setting up libdatrie1:amd64 (0.2.13-2+b1) ...
+#13 13.79 Setting up libglib2.0-0:amd64 (2.74.6-2+deb12u9) ...
+#13 13.81 No schema files found: doing nothing.
+#13 13.82 Setting up libbrotli1:amd64 (1.0.9-2+deb12u1) ...
+#13 13.85 Setting up libsqlite3-0:amd64 (3.40.1-2+deb12u2) ...
+#13 13.87 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#13 13.89 Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+#13 13.91 Setting up xkb-data (2.35.1-1) ...
+#13 13.94 Setting up libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#13 13.96 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#13 13.98 Setting up libasound2-data (1.2.8-1) ...
+#13 14.01 Setting up libx11-data (2:1.8.4-2+deb12u2) ...
+#13 14.03 Setting up libnspr4:amd64 (2:4.35-1) ...
+#13 14.06 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+#13 14.08 Setting up libavahi-common-data:amd64 (0.8-10+deb12u1) ...
+#13 14.10 Setting up libdbus-1-3:amd64 (1.14.10-1~deb12u2) ...
+#13 14.13 Setting up libfribidi0:amd64 (1.0.8-2.1) ...
+#13 14.15 Setting up libpng16-16:amd64 (1.6.39-2+deb12u6) ...
+#13 14.17 Setting up fonts-dejavu-core (2.37-6) ...
+#13 14.29 Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#13 14.32 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
+#13 14.34 Setting up at-spi2-common (2.46.0-5) ...
+#13 14.36 Setting up libasound2:amd64 (1.2.8-1+b1) ...
+#13 14.39 Setting up libthai-data (0.1.29-1) ...
+#13 14.41 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+#13 14.44 Setting up libatk1.0-0:amd64 (2.46.0-5) ...
+#13 14.46 Setting up libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#13 14.49 Setting up libbsd0:amd64 (0.11.7-2) ...
+#13 14.51 Setting up libdrm-common (2.4.114-1) ...
+#13 14.54 Setting up libxkbcommon0:amd64 (1.5.0-1) ...
+#13 14.57 Setting up libxdmcp6:amd64 (1:1.1.2-3) ...
+#13 14.59 Setting up libxcb1:amd64 (1.15-1) ...
+#13 14.61 Setting up libxcb-render0:amd64 (1.15-1) ...
+#13 14.64 Setting up fontconfig-config (2.14.1-4) ...
+#13 14.72 debconf: unable to initialize frontend: Dialog
+#13 14.72 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#13 14.72 debconf: falling back to frontend: Readline
+#13 14.72 debconf: unable to initialize frontend: Readline
+#13 14.72 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/x86_64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#13 14.72 debconf: falling back to frontend: Teletype
+#13 14.82 Setting up libxkbcommon-dev:amd64 (1.5.0-1) ...
+#13 14.84 Setting up libavahi-common3:amd64 (0.8-10+deb12u1) ...
+#13 14.87 Setting up libnss3:amd64 (2:3.87.1-1+deb12u4) ...
+#13 14.89 Setting up libxcb-shm0:amd64 (1.15-1) ...
+#13 14.92 Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+#13 14.94 Setting up libthai0:amd64 (0.1.29-1) ...
+#13 14.96 Setting up libfreetype6:amd64 (2.12.1+dfsg-5+deb12u4) ...
+#13 14.99 Setting up libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#13 15.01 Setting up libdrm2:amd64 (2.4.114-1+b1) ...
+#13 15.04 Setting up libcurl4:amd64 (7.88.1-10+deb12u15) ...
+#13 15.06 Setting up libx11-6:amd64 (2:1.8.4-2+deb12u2) ...
+#13 15.09 Setting up libharfbuzz0b:amd64 (6.0.0+dfsg-3) ...
+#13 15.11 Setting up curl (7.88.1-10+deb12u15) ...
+#13 15.13 Setting up libfontconfig1:amd64 (2.14.1-4) ...
+#13 15.16 Setting up libxcomposite1:amd64 (1:0.4.5-1) ...
+#13 15.18 Setting up libavahi-client3:amd64 (0.8-10+deb12u1) ...
+#13 15.20 Setting up fontconfig (2.14.1-4) ...
+#13 15.22 Regenerating fonts cache... 
+#13 ...
+
+#16 [fastapi 5/7] RUN uv sync --frozen --no-dev
+#16 0.299 Using CPython 3.12.7 interpreter at: /usr/local/bin/python3
+#16 0.299 Creating virtual environment at: .venv
+#16 0.650 Downloading uvloop (4.2MiB)
+#16 0.650 Downloading cryptography (4.5MiB)
+#16 0.654 Downloading pydantic-core (2.0MiB)
+#16 0.655 Downloading pygments (1.2MiB)
+#16 0.741 Downloading asyncpg (3.4MiB)
+#16 3.097  Downloaded pygments
+#16 3.691  Downloaded pydantic-core
+#16 4.691  Downloaded asyncpg
+#16 4.723  Downloaded uvloop
+#16 4.935  Downloaded cryptography
+#16 4.936 Prepared 56 packages in 4.63s
+#16 4.963 Installed 56 packages in 27ms
+#16 4.963  + annotated-doc==0.0.4
+#16 4.963  + annotated-types==0.7.0
+#16 4.963  + anyio==4.12.1
+#16 4.963  + asyncpg==0.31.0
+#16 4.963  + certifi==2026.2.25
+#16 4.963  + cffi==2.0.0
+#16 4.963  + charset-normalizer==3.4.4
+#16 4.963  + click==8.3.1
+#16 4.963  + cryptography==50.0.1
+#16 4.963  + distro==1.9.0
+#16 4.963  + dnspython==2.8.0
+#16 4.963  + email-validator==2.3.0
+#16 4.963  + fastapi==0.141.1
+#16 4.963  + fastapi-cli==0.0.32
+#16 4.963  + fastapi-cloud-cli==0.14.0
+#16 4.963  + fastar==0.12.0
+#16 4.963  + google-auth==2.48.0
+#16 4.963  + google-genai==1.65.0
+#16 4.963  + h11==0.16.0
+#16 4.963  + httpcore==1.0.9
+#16 4.963  + httptools==0.7.1
+#16 4.963  + httpx==0.28.1
+#16 4.963  + idna==3.19
+#16 4.963  + jinja2==3.1.6
+#16 4.963  + markdown-it-py==4.0.0
+#16 4.963  + markupsafe==3.0.3
+#16 4.963  + mdurl==0.1.2
+#16 4.963  + pyasn1==0.6.4
+#16 4.963  + pyasn1-modules==0.4.2
+#16 4.963  + pycparser==3.0
+#16 4.963  + pydantic==2.12.5
+#16 4.963  + pydantic-core==2.41.5
+#16 4.963  + pydantic-extra-types==2.11.0
+#16 4.963  + pydantic-settings==2.15.0
+#16 4.963  + pygments==2.21.0
+#16 4.963  + python-dotenv==1.2.3
+#16 4.963  + python-multipart==0.0.32
+#16 4.963  + pyyaml==6.0.3
+#16 4.963  + requests==2.34.2
+#16 4.963  + rich==14.3.3
+#16 4.963  + rich-toolkit==0.19.7
+#16 4.963  + rignore==0.7.6
+#16 4.963  + rsa==4.9.1
+#16 4.963  + sentry-sdk==2.53.0
+#16 4.963  + shellingham==1.5.4
+#16 4.963  + sniffio==1.3.1
+#16 4.963  + starlette==1.6.0
+#16 4.963  + tenacity==9.1.4
+#16 4.963  + typer==0.24.1
+#16 4.963  + typing-extensions==4.15.0
+#16 4.963  + typing-inspection==0.4.2
+#16 4.963  + urllib3==2.7.0
+#16 4.963  + uvicorn==0.41.0
+#16 4.963  + uvloop==0.22.1
+#16 4.963  + watchfiles==1.1.1
+#16 4.963  + websockets==16.0
+#16 DONE 5.1s
+
+#17 [fastapi 6/7] COPY . .
+#17 DONE 0.1s
+
+#13 [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends     libnss3     libdbus-1-3     libatk1.0-0     libgbm-dev     libasound2     libxrandr2     libxkbcommon-dev     libxfixes3     libxcomposite1     libxdamage1     libatk-bridge2.0-0     libpango-1.0-0     libcairo2     libcups2     curl     && rm -rf /var/lib/apt/lists/*
+#13 15.22 Regenerating fonts cache... 
+#13 ...
+
+#18 [fastapi 7/7] RUN useradd --system --uid 1001 --create-home appuser     && chown -R appuser:appuser /app
+#18 0.223 useradd warning: appuser's uid 1001 is greater than SYS_UID_MAX 999
+#18 ...
+
+#13 [backend 3/8] RUN apt-get update && apt-get install -y --no-install-recommends     libnss3     libdbus-1-3     libatk1.0-0     libgbm-dev     libasound2     libxrandr2     libxkbcommon-dev     libxfixes3     libxcomposite1     libxdamage1     libatk-bridge2.0-0     libpango-1.0-0     libcairo2     libcups2     curl     && rm -rf /var/lib/apt/lists/*
+#13 15.22 Regenerating fonts cache... done.
+#13 17.24 Setting up libxdamage1:amd64 (1:1.1.6-1) ...
+#13 17.29 Setting up libxrender1:amd64 (1:0.9.10-1.1) ...
+#13 17.34 Setting up libgbm1:amd64 (22.3.6-1+deb12u2) ...
+#13 17.38 Setting up libpango-1.0-0:amd64 (1.50.12+ds-1) ...
+#13 17.43 Setting up libxext6:amd64 (2:1.3.4-1+b1) ...
+#13 17.48 Setting up libcairo2:amd64 (1.16.0-7) ...
+#13 17.53 Setting up libgbm-dev:amd64 (22.3.6-1+deb12u2) ...
+#13 17.58 Setting up libxfixes3:amd64 (1:6.0.0-2) ...
+#13 17.62 Setting up libxrandr2:amd64 (2:1.5.2-2+b1) ...
+#13 17.67 Setting up libcups2:amd64 (2.4.2-3+deb12u11) ...
+#13 17.72 Setting up libxi6:amd64 (2:1.8-1+b1) ...
+#13 17.77 Setting up libatspi2.0-0:amd64 (2.46.0-5) ...
+#13 17.83 Setting up libatk-bridge2.0-0:amd64 (2.46.0-5) ...
+#13 17.88 Processing triggers for libc-bin (2.36-9+deb12u15) ...
+#13 DONE 18.0s
+
+#19 [backend 4/8] RUN corepack enable
+#19 DONE 0.3s
+
+#18 [fastapi 7/7] RUN useradd --system --uid 1001 --create-home appuser     && chown -R appuser:appuser /app
+#18 ...
+
+#20 [backend 5/8] COPY package.json pnpm-lock.yaml ./
+#20 DONE 0.1s
+
+#21 [backend 6/8] RUN pnpm install --frozen-lockfile
+#21 0.302 ! Corepack is about to download https://registry.npmjs.org/pnpm/-/pnpm-9.15.9.tgz
+#21 2.813 Lockfile is up to date, resolution step is skipped
+#21 2.879 Progress: resolved 1, reused 0, downloaded 0, added 0
+#21 3.004 Packages: +783
+#21 3.004 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#21 3.429 
+#21 3.429    ╭───────────────────────────────────────────────────────────────────╮
+#21 3.429    │                                                                   │
+#21 3.429    │                Update available! 9.15.9 → 12.30.1.                │
+#21 3.429    │   Changelog: https://github.com/pnpm/pnpm/releases/tag/v12.30.1   │
+#21 3.429    │            Run "corepack use pnpm@12.30.1" to update.             │
+#21 3.429    │                                                                   │
+#21 3.429    ╰───────────────────────────────────────────────────────────────────╯
+#21 3.429 
+#21 3.879 Progress: resolved 783, reused 0, downloaded 66, added 66
+#21 4.880 Progress: resolved 783, reused 0, downloaded 116, added 116
+#21 5.880 Progress: resolved 783, reused 0, downloaded 197, added 197
+#21 6.882 Progress: resolved 783, reused 0, downloaded 199, added 199
+#21 7.882 Progress: resolved 783, reused 0, downloaded 227, added 227
+#21 8.883 Progress: resolved 783, reused 0, downloaded 242, added 241
+#21 9.883 Progress: resolved 783, reused 0, downloaded 260, added 260
+#21 10.88 Progress: resolved 783, reused 0, downloaded 272, added 272
+#21 ...
+
+#18 [fastapi 7/7] RUN useradd --system --uid 1001 --create-home appuser     && chown -R appuser:appuser /app
+#18 DONE 13.3s
+
+#22 [fastapi] exporting to image
+#22 exporting layers
+#22 exporting layers 3.3s done
+#22 exporting manifest sha256:2bc07243e5f5afa4d7aad98a238af58c95bcfe4707f4b3c47d9c4d33c5c86877 0.0s done
+#22 exporting config sha256:12c2be86e9bf9d6c443d8279c2aa69cce9a910d9b488224a13d91d1d24b0a5b1 0.0s done
+#22 exporting attestation manifest sha256:11b97bbd38cf65cca07ef169d3af977c1de307a8ffc20a3115f5fe533a06e82a 0.0s done
+#22 exporting manifest list sha256:6bd84d0ed762c47e89af073e3f68cc46464951f2cd921474abd02a6079cb12c4
+#22 exporting manifest list sha256:6bd84d0ed762c47e89af073e3f68cc46464951f2cd921474abd02a6079cb12c4 0.0s done
+#22 naming to docker.io/library/videoeditor-fastapi:latest done
+#22 unpacking to docker.io/library/videoeditor-fastapi:latest
+#22 unpacking to docker.io/library/videoeditor-fastapi:latest 2.2s done
+#22 DONE 5.7s
+
+#21 [backend 6/8] RUN pnpm install --frozen-lockfile
+#21 11.88 Progress: resolved 783, reused 0, downloaded 305, added 305
+#21 12.89 Progress: resolved 783, reused 0, downloaded 314, added 314
+#21 13.89 Progress: resolved 783, reused 0, downloaded 323, added 323
+#21 14.89 Progress: resolved 783, reused 0, downloaded 328, added 328
+#21 15.89 Progress: resolved 783, reused 0, downloaded 356, added 356
+#21 16.89 Progress: resolved 783, reused 0, downloaded 397, added 397
+#21 ...
+
+#23 [fastapi] resolving provenance for metadata file
+#23 DONE 0.0s
+
+#21 [backend 6/8] RUN pnpm install --frozen-lockfile
+#21 17.89 Progress: resolved 783, reused 0, downloaded 479, added 479
+#21 18.89 Progress: resolved 783, reused 0, downloaded 529, added 529
+#21 19.89 Progress: resolved 783, reused 0, downloaded 559, added 559
+#21 20.89 Progress: resolved 783, reused 0, downloaded 591, added 590
+#21 21.89 Progress: resolved 783, reused 0, downloaded 600, added 600
+#21 22.89 Progress: resolved 783, reused 0, downloaded 625, added 624
+#21 23.89 Progress: resolved 783, reused 0, downloaded 671, added 671
+#21 24.89 Progress: resolved 783, reused 0, downloaded 696, added 696
+#21 25.89 Progress: resolved 783, reused 0, downloaded 775, added 775
+#21 26.60 Progress: resolved 783, reused 0, downloaded 783, added 783, done
+#21 26.82 .../esbuild@0.28.1/node_modules/esbuild postinstall$ node install.js
+#21 26.82 .../esbuild@0.28.2/node_modules/esbuild postinstall$ node install.js
+#21 26.87 .../esbuild@0.28.1/node_modules/esbuild postinstall: Done
+#21 26.89 .../esbuild@0.28.2/node_modules/esbuild postinstall: Done
+#21 27.05 
+#21 27.05 dependencies:
+#21 27.05 + @aws-sdk/client-s3 3.1129.0
+#21 27.05 + @aws-sdk/lib-storage 3.1129.0
+#21 27.05 + @aws-sdk/s3-request-presigner 3.1129.0
+#21 27.05 + @radix-ui/react-alert-dialog 1.1.23
+#21 27.05 + @radix-ui/react-dialog 1.1.23
+#21 27.05 + @radix-ui/react-dropdown-menu 2.1.24
+#21 27.05 + @radix-ui/react-label 2.1.15
+#21 27.05 + @radix-ui/react-menubar 1.1.24
+#21 27.05 + @radix-ui/react-progress 1.1.16
+#21 27.05 + @radix-ui/react-scroll-area 1.2.18
+#21 27.05 + @radix-ui/react-select 2.3.7
+#21 27.05 + @radix-ui/react-separator 1.1.15
+#21 27.05 + @radix-ui/react-slot 1.3.3
+#21 27.05 + @radix-ui/react-switch 1.3.7
+#21 27.05 + @radix-ui/react-tabs 1.1.21
+#21 27.05 + @radix-ui/react-tooltip 1.2.16
+#21 27.05 + @react-router/node 7.18.3
+#21 27.05 + @react-router/serve 7.18.3
+#21 27.05 + @remotion/bundler 4.0.523
+#21 27.05 + @remotion/captions 4.0.523
+#21 27.05 + @remotion/cli 4.0.523
+#21 27.05 + @remotion/eslint-plugin 4.0.523
+#21 27.05 + @remotion/media-parser 4.0.523
+#21 27.05 + @remotion/player 4.0.523
+#21 27.05 + @remotion/renderer 4.0.523
+#21 27.05 + @remotion/transitions 4.0.523
+#21 27.05 + @types/cors 2.8.19
+#21 27.05 + axios 1.20.0
+#21 27.05 + better-auth 1.7.4
+#21 27.05 + bullmq 5.81.4
+#21 27.05 + class-variance-authority 0.7.1
+#21 27.05 + clsx 2.1.1
+#21 27.05 + cors 2.8.6
+#21 27.05 + dotenv 17.4.2
+#21 27.05 + express 5.2.1
+#21 27.05 + express-rate-limit 8.7.0
+#21 27.05 + framer-motion 12.43.0
+#21 27.05 + ioredis 5.11.1
+#21 27.05 + isbot 5.2.2
+#21 27.05 + lucide-react 0.534.0
+#21 27.05 + motion 12.43.0
+#21 27.05 + next-themes 0.4.6
+#21 27.05 + pg 8.23.0
+#21 27.05 + react 19.3.0
+#21 27.05 + react-dom 19.3.0
+#21 27.05 + react-icons 5.7.0
+#21 27.05 + react-resizable-panels 3.0.6
+#21 27.05 + react-router 7.18.3
+#21 27.05 + remotion 4.0.523
+#21 27.05 + sonner 2.0.8
+#21 27.05 + tailwind-merge 3.6.0
+#21 27.05 + vaul 1.1.2
+#21 27.05 + zod 4.6.1
+#21 27.05 
+#21 27.05 devDependencies:
+#21 27.05 + @eslint/js 9.39.5
+#21 27.05 + @react-router/dev 7.18.3
+#21 27.05 + @tailwindcss/vite 4.3.3
+#21 27.05 + @types/express 5.0.6
+#21 27.05 + @types/multer 2.2.0
+#21 27.05 + @types/node 24.13.4
+#21 27.05 + @types/pg 8.23.1
+#21 27.05 + @types/react 19.3.0
+#21 27.05 + @types/react-dom 19.3.0
+#21 27.05 + @typescript-eslint/eslint-plugin 8.70.0
+#21 27.05 + @typescript-eslint/parser 8.70.0
+#21 27.05 + eslint 9.39.5
+#21 27.05 + eslint-plugin-react 7.37.5
+#21 27.05 + eslint-plugin-react-hooks 5.2.0
+#21 27.05 + multer 2.3.0
+#21 27.05 + prettier 3.9.6
+#21 27.05 + tailwindcss 4.3.3
+#21 27.05 + ts-node 10.9.2
+#21 27.05 + tsx 4.23.13
+#21 27.05 + tw-animate-css 1.4.0
+#21 27.05 + typescript 5.9.3
+#21 27.05 + vite 7.3.6
+#21 27.05 + vite-tsconfig-paths 5.1.4
+#21 27.05 
+#21 27.05 The following dependencies have build scripts that were ignored: msgpackr-extract
+#21 27.05 To allow the execution of build scripts for these packages, add their names to "pnpm.onlyBuiltDependencies" in your "package.json", then run "pnpm rebuild"
+#21 27.05 
+#21 27.09 Done in 24.6s using pnpm v9.15.9
+#21 DONE 27.3s
+
+#24 [backend 7/8] COPY . .
+#24 DONE 0.4s
+
+#25 [backend 8/8] RUN mkdir -p /app/out && chown -R node:node /app
+#25 DONE 154.2s
+
+#26 [backend] exporting to image
+#26 exporting layers
+#26 exporting layers 20.6s done
+#26 exporting manifest sha256:1e5edbca408e1fe1908ee99822491c2ff1c784266798d0c33aa65de15a16354a 0.0s done
+#26 exporting config sha256:07e569a809290e64dbb5f54579951987b133518c42518dd07cb115ddb1a05bb5 0.0s done
+#26 exporting attestation manifest sha256:6be378550767dd055bac5a0ce2cbd1c4bc6297d13f03c54439ec7b7eab1aa2cf 0.1s done
+#26 exporting manifest list sha256:5a3383477a6f59156b1efa22c4feb12bb4fc635b478c5e50851a7c706efecf03
+#26 exporting manifest list sha256:5a3383477a6f59156b1efa22c4feb12bb4fc635b478c5e50851a7c706efecf03 0.0s done
+#26 naming to docker.io/library/videoeditor-backend:latest done
+#26 unpacking to docker.io/library/videoeditor-backend:latest
+#26 unpacking to docker.io/library/videoeditor-backend:latest 18.2s done
+#26 DONE 39.0s
+
+#27 [backend] resolving provenance for metadata file
+#27 DONE 0.0s
+
+#28 [frontend internal] load build definition from Dockerfile.frontend
+#28 transferring dockerfile: 1.39kB done
+#28 DONE 0.0s
+
+#29 [frontend internal] load metadata for docker.io/library/node:20.18-bookworm-slim
+#29 DONE 3.0s
+
+#30 [frontend internal] load .dockerignore
+#30 transferring context: 246B done
+#30 DONE 0.0s
+
+#31 [frontend internal] load build context
+#31 transferring context: 8.57kB 0.0s done
+#31 DONE 0.0s
+
+#32 [frontend builder 1/8] FROM docker.io/library/node:20.18-bookworm-slim@sha256:ffc11dbf16dd0abcbb7b837410601b4d5592db2d03741e13a4a5336ab74d7ccb
+#32 resolve docker.io/library/node:20.18-bookworm-slim@sha256:ffc11dbf16dd0abcbb7b837410601b4d5592db2d03741e13a4a5336ab74d7ccb 0.0s done
+#32 DONE 0.1s
+
+#32 [frontend builder 1/8] FROM docker.io/library/node:20.18-bookworm-slim@sha256:ffc11dbf16dd0abcbb7b837410601b4d5592db2d03741e13a4a5336ab74d7ccb
+#32 sha256:dafd5988e10b6759b468f1c9e2bb458272aa6aa4f23b3374b4f1839caac0e513 0B / 448B 0.2s
+#32 sha256:4e92bbed68b7e062364b02cd41beb1ca8dd6cfc85161d1d5a64f2233769eaf4a 0B / 1.71MB 0.2s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 0B / 40.85MB 0.2s
+#32 sha256:87cebe46a2f97b37228d3284e0c40c85e0b39663aa3c0f3fb6eeabfd0ce16166 0B / 3.31kB 0.2s
+#32 sha256:dafd5988e10b6759b468f1c9e2bb458272aa6aa4f23b3374b4f1839caac0e513 448B / 448B 0.3s done
+#32 sha256:87cebe46a2f97b37228d3284e0c40c85e0b39663aa3c0f3fb6eeabfd0ce16166 3.31kB / 3.31kB 0.5s done
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 0B / 28.22MB 0.2s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 2.10MB / 28.22MB 1.1s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 2.10MB / 40.85MB 1.8s
+#32 sha256:4e92bbed68b7e062364b02cd41beb1ca8dd6cfc85161d1d5a64f2233769eaf4a 1.05MB / 1.71MB 2.3s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 4.19MB / 28.22MB 1.8s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 6.29MB / 28.22MB 2.3s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 4.19MB / 40.85MB 2.9s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 8.39MB / 28.22MB 2.9s
+#32 sha256:4e92bbed68b7e062364b02cd41beb1ca8dd6cfc85161d1d5a64f2233769eaf4a 1.71MB / 1.71MB 3.4s done
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 6.29MB / 40.85MB 3.9s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 10.49MB / 28.22MB 3.5s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 8.39MB / 40.85MB 4.7s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 13.63MB / 28.22MB 4.2s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 10.49MB / 40.85MB 5.3s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 15.73MB / 28.22MB 4.8s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 12.58MB / 40.85MB 5.9s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 17.83MB / 28.22MB 5.4s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 19.92MB / 28.22MB 6.0s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 14.68MB / 40.85MB 6.6s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 22.02MB / 28.22MB 6.5s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 16.78MB / 40.85MB 7.1s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 24.12MB / 28.22MB 6.9s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 18.87MB / 40.85MB 7.7s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 26.21MB / 28.22MB 7.5s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 20.97MB / 40.85MB 8.1s
+#32 sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 28.22MB / 28.22MB 7.7s done
+#32 extracting sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 23.07MB / 40.85MB 8.6s
+#32 extracting sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c 0.7s done
+#32 extracting sha256:87cebe46a2f97b37228d3284e0c40c85e0b39663aa3c0f3fb6eeabfd0ce16166 0.0s done
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 25.17MB / 40.85MB 9.0s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 27.26MB / 40.85MB 9.3s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 29.36MB / 40.85MB 9.6s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 31.46MB / 40.85MB 9.9s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 33.55MB / 40.85MB 10.4s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 36.70MB / 40.85MB 10.7s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 38.80MB / 40.85MB 11.0s
+#32 sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 40.85MB / 40.85MB 11.2s done
+#32 extracting sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b
+#32 extracting sha256:be5cba3f61a815a818b7c9682cceba463fba74764208ae74d788b91d0e69368b 0.9s done
+#32 DONE 12.2s
+
+#32 [frontend builder 1/8] FROM docker.io/library/node:20.18-bookworm-slim@sha256:ffc11dbf16dd0abcbb7b837410601b4d5592db2d03741e13a4a5336ab74d7ccb
+#32 extracting sha256:4e92bbed68b7e062364b02cd41beb1ca8dd6cfc85161d1d5a64f2233769eaf4a 0.0s done
+#32 extracting sha256:dafd5988e10b6759b468f1c9e2bb458272aa6aa4f23b3374b4f1839caac0e513 0.0s done
+#32 DONE 12.2s
+
+#33 [frontend builder 2/8] WORKDIR /app
+#33 DONE 0.1s
+
+#34 [frontend builder 3/8] RUN npm install -g pnpm@9.15.9
+#34 2.081 
+#34 2.081 added 1 package in 2s
+#34 2.081 
+#34 2.081 1 package is looking for funding
+#34 2.081   run `npm fund` for details
+#34 2.082 npm notice
+#34 2.082 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#34 2.082 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#34 2.082 npm notice To update run: npm install -g npm@12.2.3
+#34 2.082 npm notice
+#34 DONE 2.1s
+
+#35 [frontend builder 4/8] COPY package.json pnpm-lock.yaml ./
+#35 DONE 0.0s
+
+#36 [frontend builder 5/8] RUN pnpm install --frozen-lockfile
+#36 0.584 Lockfile is up to date, resolution step is skipped
+#36 0.639 Progress: resolved 1, reused 0, downloaded 0, added 0
+#36 0.874 Packages: +782
+#36 0.874 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#36 1.216 
+#36 1.216    ╭───────────────────────────────────────────────────────────────────╮
+#36 1.216    │                                                                   │
+#36 1.216    │                Update available! 9.15.9 → 12.30.1.                │
+#36 1.216    │   Changelog: https://github.com/pnpm/pnpm/releases/tag/v12.30.1   │
+#36 1.216    │                 Run "pnpm add -g pnpm" to update.                 │
+#36 1.216    │                                                                   │
+#36 1.216    ╰───────────────────────────────────────────────────────────────────╯
+#36 1.216 
+#36 1.640 Progress: resolved 782, reused 0, downloaded 40, added 40
+#36 2.641 Progress: resolved 782, reused 0, downloaded 150, added 150
+#36 3.641 Progress: resolved 782, reused 0, downloaded 180, added 180
+#36 4.641 Progress: resolved 782, reused 0, downloaded 205, added 205
+#36 5.641 Progress: resolved 782, reused 0, downloaded 228, added 228
+#36 6.641 Progress: resolved 782, reused 0, downloaded 252, added 252
+#36 7.641 Progress: resolved 782, reused 0, downloaded 262, added 262
+#36 8.641 Progress: resolved 782, reused 0, downloaded 275, added 274
+#36 9.642 Progress: resolved 782, reused 0, downloaded 310, added 310
+#36 10.64 Progress: resolved 782, reused 0, downloaded 321, added 320
+#36 11.64 Progress: resolved 782, reused 0, downloaded 337, added 337
+#36 12.64 Progress: resolved 782, reused 0, downloaded 375, added 375
+#36 13.64 Progress: resolved 782, reused 0, downloaded 409, added 409
+#36 14.64 Progress: resolved 782, reused 0, downloaded 495, added 495
+#36 15.64 Progress: resolved 782, reused 0, downloaded 552, added 552
+#36 16.65 Progress: resolved 782, reused 0, downloaded 560, added 560
+#36 17.65 Progress: resolved 782, reused 0, downloaded 580, added 580
+#36 18.65 Progress: resolved 782, reused 0, downloaded 591, added 591
+#36 19.65 Progress: resolved 782, reused 0, downloaded 600, added 600
+#36 20.65 Progress: resolved 782, reused 0, downloaded 632, added 630
+#36 21.65 Progress: resolved 782, reused 0, downloaded 714, added 714
+#36 22.65 Progress: resolved 782, reused 0, downloaded 760, added 760
+#36 23.35 Progress: resolved 782, reused 0, downloaded 782, added 782, done
+#36 23.89 .../esbuild@0.28.1/node_modules/esbuild postinstall$ node install.js
+#36 23.92 .../esbuild@0.28.2/node_modules/esbuild postinstall$ node install.js
+#36 23.95 .../esbuild@0.28.1/node_modules/esbuild postinstall: Done
+#36 23.96 .../esbuild@0.28.2/node_modules/esbuild postinstall: Done
+#36 24.24 
+#36 24.24 dependencies:
+#36 24.24 + @aws-sdk/client-s3 3.1129.0
+#36 24.24 + @aws-sdk/lib-storage 3.1129.0
+#36 24.24 + @aws-sdk/s3-request-presigner 3.1129.0
+#36 24.24 + @radix-ui/react-alert-dialog 1.1.23
+#36 24.24 + @radix-ui/react-dialog 1.1.23
+#36 24.24 + @radix-ui/react-dropdown-menu 2.1.24
+#36 24.24 + @radix-ui/react-label 2.1.15
+#36 24.24 + @radix-ui/react-menubar 1.1.24
+#36 24.24 + @radix-ui/react-progress 1.1.16
+#36 24.24 + @radix-ui/react-scroll-area 1.2.18
+#36 24.24 + @radix-ui/react-select 2.3.7
+#36 24.24 + @radix-ui/react-separator 1.1.15
+#36 24.24 + @radix-ui/react-slot 1.3.3
+#36 24.24 + @radix-ui/react-switch 1.3.7
+#36 24.24 + @radix-ui/react-tabs 1.1.21
+#36 24.24 + @radix-ui/react-tooltip 1.2.16
+#36 24.24 + @react-router/node 7.18.3
+#36 24.24 + @react-router/serve 7.18.3
+#36 24.24 + @remotion/bundler 4.0.523
+#36 24.24 + @remotion/captions 4.0.523
+#36 24.24 + @remotion/cli 4.0.523
+#36 24.24 + @remotion/eslint-plugin 4.0.523
+#36 24.24 + @remotion/media-parser 4.0.523
+#36 24.24 + @remotion/player 4.0.523
+#36 24.24 + @remotion/renderer 4.0.523
+#36 24.24 + @remotion/transitions 4.0.523
+#36 24.24 + @types/cors 2.8.19
+#36 24.24 + axios 1.20.0
+#36 24.24 + better-auth 1.7.4
+#36 24.24 + bullmq 5.81.4
+#36 24.24 + class-variance-authority 0.7.1
+#36 24.24 + clsx 2.1.1
+#36 24.24 + cors 2.8.6
+#36 24.24 + dotenv 17.4.2
+#36 24.24 + express 5.2.1
+#36 24.24 + express-rate-limit 8.7.0
+#36 24.24 + framer-motion 12.43.0
+#36 24.24 + ioredis 5.11.1
+#36 24.24 + isbot 5.2.2
+#36 24.24 + lucide-react 0.534.0
+#36 24.24 + motion 12.43.0
+#36 24.24 + next-themes 0.4.6
+#36 24.24 + pg 8.23.0
+#36 24.24 + react 19.3.0
+#36 24.24 + react-dom 19.3.0
+#36 24.24 + react-icons 5.7.0
+#36 24.24 + react-resizable-panels 3.0.6
+#36 24.24 + react-router 7.18.3
+#36 24.24 + remotion 4.0.523
+#36 24.24 + sonner 2.0.8
+#36 24.24 + tailwind-merge 3.6.0
+#36 24.24 + vaul 1.1.2
+#36 24.24 + zod 4.6.1
+#36 24.24 
+#36 24.24 devDependencies:
+#36 24.24 + @eslint/js 9.39.5
+#36 24.24 + @react-router/dev 7.18.3
+#36 24.24 + @tailwindcss/vite 4.3.3
+#36 24.24 + @types/express 5.0.6
+#36 24.24 + @types/multer 2.2.0
+#36 24.24 + @types/node 24.13.4
+#36 24.24 + @types/pg 8.23.1
+#36 24.24 + @types/react 19.3.0
+#36 24.24 + @types/react-dom 19.3.0
+#36 24.24 + @typescript-eslint/eslint-plugin 8.70.0
+#36 24.24 + @typescript-eslint/parser 8.70.0
+#36 24.24 + eslint 9.39.5
+#36 24.24 + eslint-plugin-react 7.37.5
+#36 24.24 + eslint-plugin-react-hooks 5.2.0
+#36 24.24 + multer 2.3.0
+#36 24.24 + prettier 3.9.6
+#36 24.24 + tailwindcss 4.3.3
+#36 24.24 + ts-node 10.9.2
+#36 24.24 + tsx 4.23.13
+#36 24.24 + tw-animate-css 1.4.0
+#36 24.24 + typescript 5.9.3
+#36 24.24 + vite 7.3.6
+#36 24.24 + vite-tsconfig-paths 5.1.4
+#36 24.24 
+#36 24.24 The following dependencies have build scripts that were ignored: msgpackr-extract
+#36 24.24 To allow the execution of build scripts for these packages, add their names to "pnpm.onlyBuiltDependencies" in your "package.json", then run "pnpm rebuild"
+#36 24.24 
+#36 24.33 Done in 24.1s using pnpm v9.15.9
+#36 DONE 24.4s
+
+#37 [frontend builder 6/8] COPY . .
+#37 DONE 0.4s
+
+#38 [frontend builder 7/8] RUN pnpm run build
+#38 0.510 
+#38 0.510 > videoeditor@ build /app
+#38 0.510 > react-router build
+#38 0.510 
+#38 1.315 vite v7.3.6 building client environment for production...
+#38 1.352 transforming...
+#38 2.296 app/components/ui/progress.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 2.304 app/components/ui/alert-dialog.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 2.306 app/components/ui/dropdown-menu.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 2.308 app/components/ui/glowing-effect.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 2.472 app/components/ui/separator.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 2.474 app/components/ui/switch.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 5.254 node_modules/.pnpm/zod@4.6.1/node_modules/zod/v4/core/util.js (400:0): A comment
+#38 5.254 
+#38 5.254 "// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+#38 5.254 
+#38 5.254 in "node_modules/.pnpm/zod@4.6.1/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+#38 5.256 node_modules/.pnpm/zod@4.6.1/node_modules/zod/v4/core/regexes.js (72:0): A comment
+#38 5.256 
+#38 5.256 "/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+#38 5.256  * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+#38 5.256  * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+#38 5.256 
+#38 5.256 in "node_modules/.pnpm/zod@4.6.1/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+#38 7.570 ✓ 2467 modules transformed.
+#38 7.594 Generated an empty chunk: "api.auth._".
+#38 7.971 rendering chunks...
+#38 8.195 computing gzip size...
+#38 8.212 build/client/.vite/manifest.json                   14.46 kB │ gzip:   1.92 kB
+#38 8.212 build/client/assets/root-yaNXhc4M.css             153.10 kB │ gzip:  22.54 kB
+#38 8.212 build/client/assets/api.auth._-l0sNRNKZ.js          0.00 kB │ gzip:   0.02 kB
+#38 8.212 build/client/assets/arrow-right-BPcv7LJx.js         0.18 kB │ gzip:   0.17 kB
+#38 8.212 build/client/assets/arrow-left-B9gHymnw.js          0.18 kB │ gzip:   0.17 kB
+#38 8.212 build/client/assets/play-BpJ8pccb.js                0.20 kB │ gzip:   0.19 kB
+#38 8.212 build/client/assets/pause-Boo_-GJm.js               0.22 kB │ gzip:   0.18 kB
+#38 8.212 build/client/assets/twitter-DSJ8I-iz.js             0.26 kB │ gzip:   0.23 kB
+#38 8.212 build/client/assets/learn-iD7TRc6P.js               0.26 kB │ gzip:   0.21 kB
+#38 8.212 build/client/assets/calendar-DLPIsXWQ.js            0.27 kB │ gzip:   0.21 kB
+#38 8.212 build/client/assets/monitor-CRkbf4PQ.js             0.27 kB │ gzip:   0.22 kB
+#38 8.212 build/client/assets/zap-DlEBtG2N.js                 0.27 kB │ gzip:   0.22 kB
+#38 8.212 build/client/assets/scissors-DXNfNKpY.js            0.32 kB │ gzip:   0.22 kB
+#38 8.212 build/client/assets/clapperboard-IAJcJckj.js        0.36 kB │ gzip:   0.26 kB
+#38 8.212 build/client/assets/github-B9oaqH23.js              0.41 kB │ gzip:   0.30 kB
+#38 8.213 build/client/assets/marketplace-Bhqva64H.js         0.45 kB │ gzip:   0.29 kB
+#38 8.213 build/client/assets/sparkles-CJXE5U3_.js            0.51 kB │ gzip:   0.29 kB
+#38 8.213 build/client/assets/wand-sparkles-rVo-AuYk.js       0.53 kB │ gzip:   0.30 kB
+#38 8.213 build/client/assets/video-CSV4_Pfk.js               0.64 kB │ gzip:   0.38 kB
+#38 8.213 build/client/assets/volume-2-y8GyzZeu.js            0.79 kB │ gzip:   0.46 kB
+#38 8.213 build/client/assets/input-_EMv1lk2.js               0.85 kB │ gzip:   0.46 kB
+#38 8.213 build/client/assets/preload-helper-BXl3LOEh.js      1.11 kB │ gzip:   0.65 kB
+#38 8.213 build/client/assets/createLucideIcon-BV4Syeeq.js    1.18 kB │ gzip:   0.70 kB
+#38 8.213 build/client/assets/KimuLogo-CUAr14eL.js            2.25 kB │ gzip:   1.28 kB
+#38 8.213 build/client/assets/iconBase-Ccfl3voP.js            2.46 kB │ gzip:   1.08 kB
+#38 8.213 build/client/assets/badge-CKRgW33K.js               2.51 kB │ gzip:   1.11 kB
+#38 8.213 build/client/assets/index-BZ5J1J1Z.js               3.31 kB │ gzip:   1.51 kB
+#38 8.213 build/client/assets/index-BP3seR4_.js               4.02 kB │ gzip:   1.47 kB
+#38 8.213 build/client/assets/index-BiqVCvQq.js               4.12 kB │ gzip:   1.94 kB
+#38 8.213 build/client/assets/button-C8267W-A.js              5.12 kB │ gzip:   2.24 kB
+#38 8.213 build/client/assets/profile-DA5TYTTE.js             5.17 kB │ gzip:   1.95 kB
+#38 8.213 build/client/assets/login-D6TWCQ4R.js               5.84 kB │ gzip:   1.99 kB
+#38 8.213 build/client/assets/roadmap-BQ7EcWho.js             7.47 kB │ gzip:   2.68 kB
+#38 8.213 build/client/assets/glowing-effect-Bay9Vdpl.js     10.71 kB │ gzip:   4.49 kB
+#38 8.213 build/client/assets/root-4W0MeUWy.js               10.75 kB │ gzip:   3.87 kB
+#38 8.213 build/client/assets/NotFound-Caj-djU2.js           14.10 kB │ gzip:   3.29 kB
+#38 8.213 build/client/assets/terms-C-56s0T4.js              14.23 kB │ gzip:   4.29 kB
+#38 8.213 build/client/assets/privacy-D6G2I8j2.js            15.51 kB │ gzip:   4.22 kB
+#38 8.213 build/client/assets/useAuth-9Xou6iGi.js            23.32 kB │ gzip:   8.17 kB
+#38 8.213 build/client/assets/auth-client-BNqcV69w.js        26.77 kB │ gzip:   9.92 kB
+#38 8.213 build/client/assets/utils-DCADjnpI.js              27.55 kB │ gzip:   8.70 kB
+#38 8.213 build/client/assets/index-BGIe_JmJ.js              34.47 kB │ gzip:   9.78 kB
+#38 8.213 build/client/assets/projects-CVxtCeDM.js           45.24 kB │ gzip:  14.14 kB
+#38 8.213 build/client/assets/landing-DgqM1l_U.js            49.73 kB │ gzip:  13.30 kB
+#38 8.213 build/client/assets/single-value-4jXMNDhT.js       58.21 kB │ gzip:  20.64 kB
+#38 8.213 build/client/assets/proxy-BXeBIjZw.js              65.59 kB │ gzip:  20.91 kB
+#38 8.213 build/client/assets/alert-dialog-BGVtfgFQ.js       85.62 kB │ gzip:  31.01 kB
+#38 8.213 build/client/assets/jsx-runtime-CF7hPxfH.js       129.97 kB │ gzip:  43.85 kB
+#38 8.213 build/client/assets/misc-rB7rnaGM.js              168.80 kB │ gzip:  52.76 kB
+#38 8.213 build/client/assets/entry.client-CuNNi8fH.js      215.01 kB │ gzip:  67.44 kB
+#38 8.213 build/client/assets/home-CbD1m1kd.js              559.49 kB │ gzip: 168.73 kB
+#38 8.213 
+#38 8.213 (!) Some chunks are larger than 500 kB after minification. Consider:
+#38 8.213 - Using dynamic import() to code-split the application
+#38 8.213 - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+#38 8.213 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#38 8.214 ✓ built in 6.88s
+#38 8.238   ⚠️  Future Flag Warning: Route middleware support is changing in React Router v8.
+#38 8.238      You can use the `future.v8_middleware` flag to opt in early.
+#38 8.238      -> https://reactrouter.com/v7/upgrading/future#futurev8_middleware
+#38 8.238   ⚠️  Future Flag Warning: Route module splitting behavior is changing in React Router v8.
+#38 8.238      You can use the `future.v8_splitRouteModules` flag to opt in early.
+#38 8.238      -> https://reactrouter.com/v7/upgrading/future#futurev8_splitroutemodules
+#38 8.238   ⚠️  Future Flag Warning: Vite Environment API usage is changing in React Router v8.
+#38 8.238      You can use the `future.v8_viteEnvironmentApi` flag to opt in early.
+#38 8.238      -> https://reactrouter.com/v7/upgrading/future#futurev8_viteenvironmentapi
+#38 8.238   ⚠️  Future Flag Warning: Request handling behavior is changing in React Router v8.
+#38 8.238      You can use the `future.v8_passThroughRequests` flag to opt in early.
+#38 8.238      -> https://reactrouter.com/v7/upgrading/future#futurev8_passthroughrequests
+#38 8.238   ⚠️  Future Flag Warning: Data request URL formats are changing in React Router v8.
+#38 8.238      You can use the `future.v8_trailingSlashAwareDataRequests` flag to opt in early.
+#38 8.238      -> https://reactrouter.com/v7/upgrading/future#futurev8_trailingslashawaredatarequests
+#38 8.262 vite v7.3.6 building ssr environment for production...
+#38 8.266 transforming...
+#38 8.760 app/components/ui/glowing-effect.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 8.762 app/components/ui/progress.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 8.766 app/components/ui/dropdown-menu.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 8.768 app/components/ui/alert-dialog.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 8.773 app/components/ui/separator.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 8.777 app/components/ui/switch.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+#38 9.083 "MotionValue" is imported from external module "framer-motion" but never used in "app/components/ui/following-pointer.tsx".
+#38 9.083 "Edit3", "ShieldCheck" and "Lock" are imported from external module "lucide-react" but never used in "app/routes/projects.tsx" and "app/routes/privacy.tsx".
+#38 9.083 "OffthreadVideo" is imported from external module "remotion" but never used in "app/components/timeline/MediaBin.tsx".
+#38 9.083 ✓ 98 modules transformed.
+#38 9.186 [plugin vite:reporter] 
+#38 9.186 (!) /app/app/lib/auth-client.ts is dynamically imported by /app/app/routes/profile.tsx, /app/app/routes/projects.tsx but also statically imported by /app/app/hooks/useAuth.ts, /app/app/routes/login.tsx, dynamic import will not move module into another chunk.
+#38 9.186 
+#38 9.186 rendering chunks...
+#38 9.190 build/server/.vite/manifest.json                 0.23 kB
+#38 9.190 build/server/assets/server-build-CTwjM4NT.css  162.03 kB
+#38 9.190 build/server/index.js                          684.95 kB
+#38 9.191 
+#38 9.191 ✓ 1 asset cleaned from React Router server build.
+#38 9.191 build/server/assets/server-build-CTwjM4NT.css
+#38 9.191 
+#38 9.191 ✓ built in 929ms
+#38 DONE 9.3s
+
+#39 [frontend builder 8/8] RUN pnpm prune --prod
+#39 0.614 Lockfile is up to date, resolution step is skipped
+#39 0.666 Packages: -13
+#39 0.666 -------------
+#39 1.830 
+#39 1.830 devDependencies:
+#39 1.830 - @eslint/js 9.39.5
+#39 1.830 - @react-router/dev 7.18.3
+#39 1.830 - @tailwindcss/vite 4.3.3
+#39 1.830 - @types/express 5.0.6
+#39 1.830 - @types/multer 2.2.0
+#39 1.830 - @types/node 24.13.4
+#39 1.830 - @types/pg 8.23.1
+#39 1.830 - @types/react 19.3.0
+#39 1.830 - @types/react-dom 19.3.0
+#39 1.830 - @typescript-eslint/eslint-plugin 8.70.0
+#39 1.830 - @typescript-eslint/parser 8.70.0
+#39 1.830 - eslint 9.39.5
+#39 1.830 - eslint-plugin-react 7.37.5
+#39 1.830 - eslint-plugin-react-hooks 5.2.0
+#39 1.830 - multer 2.3.0
+#39 1.830 - prettier 3.9.6
+#39 1.830 - tailwindcss 4.3.3
+#39 1.830 - ts-node 10.9.2
+#39 1.830 - tsx 4.23.13
+#39 1.830 - tw-animate-css 1.4.0
+#39 1.830 - typescript 5.9.3
+#39 1.830 - vite 7.3.6
+#39 1.830 - vite-tsconfig-paths 5.1.4
+#39 1.830 
+#39 DONE 1.9s
+
+#40 [frontend runtime 4/7] COPY --from=builder /app/package.json /app/pnpm-lock.yaml ./
+#40 DONE 0.0s
+
+#41 [frontend runtime 5/7] COPY --from=builder /app/node_modules ./node_modules
+#41 DONE 4.1s
+
+#42 [frontend runtime 6/7] COPY --from=builder /app/build ./build
+#42 DONE 0.7s
+
+#43 [frontend runtime 7/7] COPY --from=builder /app/public ./public
+#43 DONE 0.3s
+
+#44 [frontend] exporting to image
+#44 exporting layers
+#44 exporting layers 17.1s done
+#44 exporting manifest sha256:0674c53b83ccf84db254c51180c10a7eba561398e088cdf188619729d5e919e1 0.1s done
+#44 exporting config sha256:4c5a0f052e7096ae28cf07bec8e2bbf8d1a2b093155a4925d73e70756a753618 0.1s done
+#44 exporting attestation manifest sha256:a77ba1543c3eafd25b9a2d848fac6d8926b9f60fba1d913abb1750df4f695f0a
+#44 exporting attestation manifest sha256:a77ba1543c3eafd25b9a2d848fac6d8926b9f60fba1d913abb1750df4f695f0a 0.2s done
+#44 exporting manifest list sha256:5ca5d8f1ebad1cbc98be414c0931fb1eed78d388b5224b22bc168f4229ea8ec8
+#44 exporting manifest list sha256:5ca5d8f1ebad1cbc98be414c0931fb1eed78d388b5224b22bc168f4229ea8ec8 0.1s done
+#44 naming to docker.io/library/videoeditor-frontend:latest
+#44 naming to docker.io/library/videoeditor-frontend:latest 0.0s done
+#44 unpacking to docker.io/library/videoeditor-frontend:latest
+#44 unpacking to docker.io/library/videoeditor-frontend:latest 7.0s done
+#44 CANCELED
+
