@@ -54,3 +54,86 @@ a16850beb502: Pull complete
 f26224b0855c: Pull complete
 8f57b9e18f3e: Pull complete
 d3be6321b02d: Pull complete
+095035023219: Download complete
+095035023219: Pull complete
+75bcdfd6be30: Pull complete
+bc142a76b3d2: Pull complete
+e46b2d8a5a6d: Pull complete
+133191d28ced: Pull complete
+Digest: sha256:e7c17a5c9f5898068f8789bf98ccbd17bb87b647ee0352d4576eeb9d044ab092
+Status: Downloaded newer image for atlassian/jira-software:latest
+ed7d1f34ec50c36ed7f8a16fed84993bbdf8c9b7d655478797481ed43f349008
+CONTAINER ID   IMAGE                            COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+ed7d1f34ec50   atlassian/jira-software:latest   "/usr/bin/tini -- /e…"   21 seconds ago   Up 20 seconds   0.0.0.0:2990->8080/tcp, [::]:2990->8080/tcp   jira
+2026-12-20 01:22:01,290+0000 Jira-Bootstrap INFO      [c.a.j.config.database.SystemDatabaseConfigurationLoader] Reading database configuration from /var/atlassian/application-data/jira/dbconfig.xml
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Secret Service is enabled
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Detected new password in the xml file, that hadn't been encrypted by Secret Service
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Trying to get password from xml and decrypt it with legacy Secret Store Provider
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Database password decryption not performed.
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Getting plaintext password from config, encrypting it and storing in Secret Service.
+2026-12-20 01:22:01,292+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretServiceManagement] Re-loading SecretService configuration
+2026-12-20 01:22:01,294+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretService] Re-configuring SecretService to use new default backend: ATL_SECRET_AES_256_2026-12-20-012200_81ce445c-d346-4d09-bfea-af504e584a2c
+2026-12-20 01:22:01,296+0000 Jira-Bootstrap INFO      [c.a.j.config.database.SystemDatabaseConfigurationLoader] Reading database configuration from /var/atlassian/application-data/jira/dbconfig.xml
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Secret Service is enabled
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Detected new password in the xml file, that hadn't been encrypted by Secret Service
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Trying to get password from xml and decrypt it with legacy Secret Store Provider
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Database password decryption not performed.
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Getting plaintext password from config, encrypting it and storing in Secret Service.
+2026-12-20 01:22:01,298+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretServiceManagement] Re-loading SecretService configuration
+2026-12-20 01:22:01,299+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretService] Re-configuring SecretService to use new default backend: ATL_SECRET_AES_256_2026-12-20-012200_81ce445c-d346-4d09-bfea-af504e584a2c
+2026-12-20 01:22:01,880+0000 Jira-Bootstrap INFO      [c.a.j.config.database.SystemDatabaseConfigurationLoader] Reading database configuration from /var/atlassian/application-data/jira/dbconfig.xml
+2026-12-20 01:22:01,882+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Secret Service is enabled
+2026-12-20 01:22:01,883+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Detected new password in the xml file, that hadn't been encrypted by Secret Service
+2026-12-20 01:22:01,883+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Trying to get password from xml and decrypt it with legacy Secret Store Provider
+2026-12-20 01:22:01,883+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Database password decryption not performed.
+2026-12-20 01:22:01,883+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Getting plaintext password from config, encrypting it and storing in Secret Service.
+2026-12-20 01:22:01,883+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretServiceManagement] Re-loading SecretService configuration
+2026-12-20 01:22:01,885+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretService] Re-configuring SecretService to use new default backend: ATL_SECRET_AES_256_2026-12-20-012200_81ce445c-d346-4d09-bfea-af504e584a2c
+2026-12-20 01:22:02,152+0000 Jira-Bootstrap INFO      [c.a.jira.startup.JiraStartupLogger] 
+    
+    ___ Starting the JIRA Plugin System _________________
+    
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/opt/atlassian/jira/atlassian-jira/WEB-INF/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+2026-12-20 01:22:05,541+0000 Jira-Bootstrap INFO      [c.a.j.config.database.SystemDatabaseConfigurationLoader] Reading database configuration from /var/atlassian/application-data/jira/dbconfig.xml
+2026-12-20 01:22:05,543+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Secret Service is enabled
+2026-12-20 01:22:05,544+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Detected new password in the xml file, that hadn't been encrypted by Secret Service
+2026-12-20 01:22:05,544+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Trying to get password from xml and decrypt it with legacy Secret Store Provider
+2026-12-20 01:22:05,544+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Database password decryption not performed.
+2026-12-20 01:22:05,544+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Getting plaintext password from config, encrypting it and storing in Secret Service.
+2026-12-20 01:22:05,544+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretServiceManagement] Re-loading SecretService configuration
+2026-12-20 01:22:05,545+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretService] Re-configuring SecretService to use new default backend: ATL_SECRET_AES_256_2026-12-20-012200_81ce445c-d346-4d09-bfea-af504e584a2c
+2026-12-20 01:22:05,562+0000 Jira-Bootstrap INFO      [c.a.jira.startup.JiraStartupLogger] Running Jira startup checks.
+2026-12-20 01:22:05,562+0000 Jira-Bootstrap INFO      [c.a.jira.startup.JiraStartupLogger] Jira pre-database startup checks completed successfully.
+2026-12-20 01:22:05,601+0000 Jira-Bootstrap INFO      [c.a.j.config.database.SystemDatabaseConfigurationLoader] Reading database configuration from /var/atlassian/application-data/jira/dbconfig.xml
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Secret Service is enabled
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Detected new password in the xml file, that hadn't been encrypted by Secret Service
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Trying to get password from xml and decrypt it with legacy Secret Store Provider
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Database password decryption not performed.
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigHandler] Getting plaintext password from config, encrypting it and storing in Secret Service.
+2026-12-20 01:22:05,602+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretServiceManagement] Re-loading SecretService configuration
+2026-12-20 01:22:05,603+0000 Jira-Bootstrap INFO      [c.a.secrets.service.DefaultSecretService] Re-configuring SecretService to use new default backend: ATL_SECRET_AES_256_2026-12-20-012200_81ce445c-d346-4d09-bfea-af504e584a2c
+2026-12-20 01:22:05,605+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigurationManagerImpl] The database is not yet configured. Enqueuing Database Checklist Launcher on post-database-configured-but-pre-database-activated queue
+2026-12-20 01:22:05,606+0000 Jira-Bootstrap INFO      [c.a.j.config.database.DatabaseConfigurationManagerImpl] The database is not yet configured. Enqueuing Post database-configuration launchers on post-database-activated queue
+2026-12-20 01:22:05,616+0000 Jira-Bootstrap INFO      [c.a.jira.startup.LauncherContextListener] Startup is complete. Jira is ready to serve.
+2026-12-20 01:22:05,617+0000 Jira-Bootstrap INFO      [c.a.jira.startup.LauncherContextListener] Memory Usage:
+    ---------------------------------------------------------------------------------
+      Heap memory     :  Used:  197 MiB.  Committed:  384 MiB.  Max: 2048 MiB
+      Non-heap memory :  Used:  125 MiB.  Committed:  171 MiB.  Max: 1536 MiB
+    ---------------------------------------------------------------------------------
+      TOTAL           :  Used:  322 MiB.  Committed:  555 MiB.  Max: 3584 MiB
+    ---------------------------------------------------------------------------------
+HTTP/1.1 302 
+X-AREQUESTID: 82x1x1
+Referrer-Policy: strict-origin-when-cross-origin
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+Strict-Transport-Security: max-age=31536000
+Location: /secure/SetupDatabase!default.jspa
+Content-Type: text/html;charset=UTF-8
+jira
+jira
