@@ -1,0 +1,44 @@
+64fd2ea87a54500172b09ec2a2c246f954969614264672ca4911431c15babff3
+mysql: [Warning] Using a password on the command line interface can be insecure.
+id	customer_id	product_id	sale_date	amount	region
+1	1	101	2026-01-05	1500.00	Москва
+2	2	102	2026-01-06	800.00	СПб
+3	1	103	2026-01-07	2300.00	Москва
+4	3	101	2026-01-08	450.00	Казань
+5	2	104	2026-01-09	1200.00	СПб
+6	1	102	2026-01-10	990.00	Москва
+7	4	105	2026-01-11	3000.00	Новосибирск
+8	3	103	2026-01-12	750.00	Казань
+9	2	101	2026-01-13	1800.00	СПб
+10	4	104	2026-01-14	2100.00	Новосибирск
+11	1	105	2026-01-15	600.00	Москва
+12	3	102	2026-01-16	1350.00	Казань
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	ALL	NULL	NULL	NULL	NULL	12	100.00	Using filesort
+*************************** 1. row ***************************
+EXPLAIN: -> Sort: sales.sale_date  (cost=1.45 rows=12) (actual time=0.0282..0.0288 rows=12 loops=1)
+    -> Table scan on sales  (cost=1.45 rows=12) (actual time=0.00637..0.00859 rows=12 loops=1)
+
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	ALL	NULL	NULL	NULL	NULL	12	100.00	Using filesort
+*************************** 1. row ***************************
+EXPLAIN: -> Sort: sales.sale_date  (cost=1.45 rows=12) (actual time=0.0309..0.0321 rows=12 loops=1)
+    -> Table scan on sales  (cost=1.45 rows=12) (actual time=0.0147..0.0189 rows=12 loops=1)
+
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	ALL	NULL	NULL	NULL	NULL	12	100.00	Using filesort
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	ALL	NULL	NULL	NULL	NULL	12	100.00	Using filesort
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	ALL	NULL	NULL	NULL	NULL	12	100.00	Using filesort
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	index	idx_sales_cust_date	idx_sales_cust_date	7	NULL	12	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	index	idx_sales_cust_date,idx_sales_customer	idx_sales_customer	4	NULL	12	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	index	idx_sales_cust_date,idx_sales_customer	idx_sales_customer	4	NULL	12	100.00	NULL
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	sales	NULL	index	idx_sales_cust_date,idx_sales_customer,idx_sales_cover_group	idx_sales_cover_group	9	NULL	12	100.00	Using index
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+my-mysql
+mysql_data
