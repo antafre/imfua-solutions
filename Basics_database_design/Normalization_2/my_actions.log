@@ -1,0 +1,151 @@
+2026-12-20T03:14:48.841707Z	    9 Connect	root@localhost on  using Socket
+2026-12-20T03:14:48.841913Z	    9 Query	select @@version_comment limit 1
+2026-12-20T03:14:48.855226Z	    9 Query	SELECT DATABASE()
+2026-12-20T03:14:48.855433Z	    9 Init DB	sales_norm
+2026-12-20T03:14:48.855578Z	    9 Query	CREATE TABLE sales_unnormalized (
+    sale_id       INT,
+    sale_date     DATE,
+    client_id     INT,
+    client_name   VARCHAR(100),
+    client_city   VARCHAR(100),
+    product_id    INT,
+    product_name  VARCHAR(100),
+    unit_price    DECIMAL(10,2),
+    quantity      INT
+)
+2026-12-20T03:14:48.911685Z	    9 Query	INSERT INTO sales_unnormalized VALUES
+(5001, '2026-11-01', 101, 'Иванов Иван',     'Москва',           201, 'Монитор',    15000.00, 2),
+(5001, '2026-11-01', 101, 'Иванов Иван',     'Москва',           202, 'Клавиатура',  2000.00, 1),
+(5002, '2026-11-02', 102, 'Петрова Мария',   'Санкт-Петербург', 203, 'Мышь',        1000.00, 3),
+(5002, '2026-11-02', 102, 'Петрова Мария',   'Санкт-Петербург', 204, 'Наушники',    3500.00, 1),
+(5003, '2026-11-03', 101, 'Иванов Иван',     'Москва',           205, 'Колонки',     2500.00, 2),
+(5004, '2026-11-04', 103, 'Сидоров Алексей', 'Казань',           202, 'Клавиатура',  2000.00, 5),
+(5004, '2026-11-04', 103, 'Сидоров Алексей', 'Казань',           203, 'Мышь',        1000.00, 2),
+(5005, '2026-11-05', 102, 'Петрова Мария',   'Санкт-Петербург', 201, 'Монитор',    15000.00, 1),
+(5006, '2026-11-06', 103, 'Сидоров Алексей', 'Казань',           204, 'Наушники',    3500.00, 2),
+(5006, '2026-11-06', 103, 'Сидоров Алексей', 'Казань',           205, 'Колонки',     2500.00, 1)
+2026-12-20T03:14:48.934772Z	    9 Query	SELECT * FROM sales_unnormalized
+2026-12-20T03:14:48.945418Z	    9 Query	SELECT sale_id, client_name, client_city FROM sales_unnormalized WHERE client_id=101
+2026-12-20T03:14:48.946011Z	    9 Query	DELETE FROM sales_unnormalized WHERE client_id=103
+2026-12-20T03:14:48.955729Z	    9 Query	SELECT DISTINCT client_id, client_name FROM sales_unnormalized
+2026-12-20T03:14:48.956093Z	    9 Query	DROP TABLE sales_unnormalized
+2026-12-20T03:14:48.996174Z	    9 Query	CREATE TABLE sales_unnormalized (
+    sale_id       INT,
+    sale_date     DATE,
+    client_id     INT,
+    client_name   VARCHAR(100),
+    client_city   VARCHAR(100),
+    product_id    INT,
+    product_name  VARCHAR(100),
+    unit_price    DECIMAL(10,2),
+    quantity      INT
+)
+2026-12-20T03:14:49.059724Z	    9 Query	INSERT INTO sales_unnormalized VALUES
+(5001, '2026-11-01', 101, 'Иванов Иван',     'Москва',           201, 'Монитор',    15000.00, 2),
+(5001, '2026-11-01', 101, 'Иванов Иван',     'Москва',           202, 'Клавиатура',  2000.00, 1),
+(5002, '2026-11-02', 102, 'Петрова Мария',   'Санкт-Петербург', 203, 'Мышь',        1000.00, 3),
+(5002, '2026-11-02', 102, 'Петрова Мария',   'Санкт-Петербург', 204, 'Наушники',    3500.00, 1),
+(5003, '2026-11-03', 101, 'Иванов Иван',     'Москва',           205, 'Колонки',     2500.00, 2),
+(5004, '2026-11-04', 103, 'Сидоров Алексей', 'Казань',           202, 'Клавиатура',  2000.00, 5),
+(5004, '2026-11-04', 103, 'Сидоров Алексей', 'Казань',           203, 'Мышь',        1000.00, 2),
+(5005, '2026-11-05', 102, 'Петрова Мария',   'Санкт-Петербург', 201, 'Монитор',    15000.00, 1),
+(5006, '2026-11-06', 103, 'Сидоров Алексей', 'Казань',           204, 'Наушники',    3500.00, 2),
+(5006, '2026-11-06', 103, 'Сидоров Алексей', 'Казань',           205, 'Колонки',     2500.00, 1)
+2026-12-20T03:14:49.072128Z	    9 Quit	
+2026-12-20T03:14:49.137248Z	   10 Connect	root@localhost on  using Socket
+2026-12-20T03:14:49.145606Z	   10 Init DB	sales_norm
+2026-12-20T03:14:49.145862Z	   10 Query	show tables
+2026-12-20T03:14:49.146699Z	   10 Query	show table status like 'sales\_unnormalized'
+2026-12-20T03:14:49.147367Z	   10 Query	show create table `sales_unnormalized`
+2026-12-20T03:14:49.147584Z	   10 Query	show fields from `sales_unnormalized`
+2026-12-20T03:14:49.148357Z	   10 Query	show fields from `sales_unnormalized`
+2026-12-20T03:14:49.148868Z	   10 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sales_unnormalized`
+2026-12-20T03:14:49.149121Z	   10 Query	use `sales_norm`
+2026-12-20T03:14:49.149188Z	   10 Query	select @@collation_database
+2026-12-20T03:14:49.149972Z	   10 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'sales_unnormalized'
+2026-12-20T03:14:49.150266Z	   10 Quit	
+2026-12-20T03:14:49.209997Z	   11 Connect	root@localhost on  using Socket
+2026-12-20T03:14:49.210134Z	   11 Query	select @@version_comment limit 1
+2026-12-20T03:14:49.210263Z	   11 Query	SELECT DATABASE()
+2026-12-20T03:14:49.210341Z	   11 Init DB	sales_norm
+2026-12-20T03:14:49.210414Z	   11 Query	CREATE TABLE clients (
+  client_id INT PRIMARY KEY,
+  client_name VARCHAR(100) NOT NULL,
+  client_city VARCHAR(100) NOT NULL
+)
+2026-12-20T03:14:49.277913Z	   11 Query	CREATE TABLE products (
+  product_id INT PRIMARY KEY,
+  product_name VARCHAR(100) NOT NULL,
+  unit_price DECIMAL(10,2) NOT NULL
+)
+2026-12-20T03:14:49.338462Z	   11 Query	CREATE TABLE sales (
+  sale_id INT PRIMARY KEY,
+  sale_date DATE NOT NULL,
+  client_id INT NOT NULL,
+  FOREIGN KEY (client_id) REFERENCES clients(client_id)
+)
+2026-12-20T03:14:49.419447Z	   11 Query	CREATE TABLE sale_items (
+  sale_id INT NOT NULL,
+  product_id INT NOT NULL,
+  quantity INT NOT NULL,
+  PRIMARY KEY (sale_id, product_id),
+  FOREIGN KEY (sale_id) REFERENCES sales(sale_id),
+  FOREIGN KEY (product_id) REFERENCES products(product_id)
+)
+2026-12-20T03:14:49.488580Z	   11 Query	INSERT INTO clients SELECT DISTINCT client_id, client_name, client_city FROM sales_unnormalized
+2026-12-20T03:14:49.501621Z	   11 Query	INSERT INTO products SELECT DISTINCT product_id, product_name, unit_price FROM sales_unnormalized
+2026-12-20T03:14:49.512695Z	   11 Query	INSERT INTO sales SELECT DISTINCT sale_id, sale_date, client_id FROM sales_unnormalized
+2026-12-20T03:14:49.524202Z	   11 Query	INSERT INTO sale_items SELECT sale_id, product_id, quantity FROM sales_unnormalized
+2026-12-20T03:14:49.536589Z	   11 Query	SELECT * FROM clients
+2026-12-20T03:14:49.536786Z	   11 Query	SELECT * FROM products
+2026-12-20T03:14:49.536879Z	   11 Query	SELECT * FROM sales
+2026-12-20T03:14:49.536958Z	   11 Query	SELECT * FROM sale_items
+2026-12-20T03:14:49.537040Z	   11 Query	SELECT SUM(unit_price*quantity) AS bad_total FROM sales_unnormalized
+2026-12-20T03:14:49.537146Z	   11 Query	SELECT SUM(p.unit_price*si.quantity) AS norm_total FROM sale_items si JOIN products p ON p.product_id=si.product_id
+2026-12-20T03:14:49.537307Z	   11 Query	SELECT COUNT(*) AS bad_rows FROM sales_unnormalized
+2026-12-20T03:14:49.537975Z	   11 Query	SELECT COUNT(*) AS norm_rows FROM sale_items
+2026-12-20T03:14:49.538059Z	   11 Quit	
+2026-12-20T03:14:49.596341Z	   12 Connect	root@localhost on  using Socket
+2026-12-20T03:14:49.600534Z	   12 Init DB	sales_norm
+2026-12-20T03:14:49.600670Z	   12 Query	show tables
+2026-12-20T03:14:49.601153Z	   12 Query	show table status like 'clients'
+2026-12-20T03:14:49.601809Z	   12 Query	show create table `clients`
+2026-12-20T03:14:49.601998Z	   12 Query	show fields from `clients`
+2026-12-20T03:14:49.602487Z	   12 Query	show fields from `clients`
+2026-12-20T03:14:49.603126Z	   12 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `clients`
+2026-12-20T03:14:49.603678Z	   12 Query	use `sales_norm`
+2026-12-20T03:14:49.603810Z	   12 Query	select @@collation_database
+2026-12-20T03:14:49.604742Z	   12 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'clients'
+2026-12-20T03:14:49.605069Z	   12 Query	show table status like 'products'
+2026-12-20T03:14:49.605816Z	   12 Query	show create table `products`
+2026-12-20T03:14:49.606181Z	   12 Query	show fields from `products`
+2026-12-20T03:14:49.606639Z	   12 Query	show fields from `products`
+2026-12-20T03:14:49.607135Z	   12 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `products`
+2026-12-20T03:14:49.607375Z	   12 Query	use `sales_norm`
+2026-12-20T03:14:49.607453Z	   12 Query	select @@collation_database
+2026-12-20T03:14:49.607987Z	   12 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'products'
+2026-12-20T03:14:49.608176Z	   12 Query	show table status like 'sale\_items'
+2026-12-20T03:14:49.608817Z	   12 Query	show create table `sale_items`
+2026-12-20T03:14:49.609014Z	   12 Query	show fields from `sale_items`
+2026-12-20T03:14:49.609418Z	   12 Query	show fields from `sale_items`
+2026-12-20T03:14:49.609867Z	   12 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sale_items`
+2026-12-20T03:14:49.610085Z	   12 Query	use `sales_norm`
+2026-12-20T03:14:49.610147Z	   12 Query	select @@collation_database
+2026-12-20T03:14:49.610700Z	   12 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'sale_items'
+2026-12-20T03:14:49.610893Z	   12 Query	show table status like 'sales'
+2026-12-20T03:14:49.611447Z	   12 Query	show create table `sales`
+2026-12-20T03:14:49.611662Z	   12 Query	show fields from `sales`
+2026-12-20T03:14:49.612069Z	   12 Query	show fields from `sales`
+2026-12-20T03:14:49.612519Z	   12 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sales`
+2026-12-20T03:14:49.612768Z	   12 Query	use `sales_norm`
+2026-12-20T03:14:49.612825Z	   12 Query	select @@collation_database
+2026-12-20T03:14:49.613370Z	   12 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'sales'
+2026-12-20T03:14:49.613562Z	   12 Query	show table status like 'sales\_unnormalized'
+2026-12-20T03:14:49.614146Z	   12 Query	show create table `sales_unnormalized`
+2026-12-20T03:14:49.614361Z	   12 Query	show fields from `sales_unnormalized`
+2026-12-20T03:14:49.614817Z	   12 Query	show fields from `sales_unnormalized`
+2026-12-20T03:14:49.615268Z	   12 Query	SELECT /*!40001 SQL_NO_CACHE */ * FROM `sales_unnormalized`
+2026-12-20T03:14:49.615467Z	   12 Query	use `sales_norm`
+2026-12-20T03:14:49.615528Z	   12 Query	select @@collation_database
+2026-12-20T03:14:49.616041Z	   12 Query	SELECT COLUMN_NAME,                       JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')                FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'sales_norm' AND TABLE_NAME = 'sales_unnormalized'
+2026-12-20T03:14:49.616229Z	   12 Quit	
