@@ -1,0 +1,24 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  9.728kB
+Step 1/11 : FROM maven:3.8.5-eclipse-temurin-17 AS builder
+3.8.5-eclipse-temurin-17: Pulling from library/maven
+405f018f9d1d: Pulling fs layer
+b7c8ade205be: Pulling fs layer
+af122caf9338: Pulling fs layer
+eb991d49ce62: Pulling fs layer
+3e8b22b52ec7: Pulling fs layer
+160c99d3182b: Pulling fs layer
+13841d2eaa3e: Pulling fs layer
+e07a736be37f: Pulling fs layer
+eb991d49ce62: Download complete
+b7c8ade205be: Download complete
+af122caf9338: Download complete
+13841d2eaa3e: Download complete
+160c99d3182b: Download complete
+3e8b22b52ec7: Download complete
+405f018f9d1d: Download complete
+405f018f9d1d: Pull complete
+160c99d3182b: Pull complete
