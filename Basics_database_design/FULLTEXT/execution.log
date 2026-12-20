@@ -1,0 +1,29 @@
+3d0ee878ce829d89f58eb06e4cbd2452d696dbda4fe7a9a0b5e72885672c44b6
+mysql: [Warning] Using a password on the command line interface can be insecure.
+id	title	body	author	created_at
+1	MySQL FULLTEXT search	MySQL provides full-text search capabilities. You can search for words in text columns using MATCH AGAINST syntax. FULLTEXT indexes are fast.	Иван	2026-12-20 03:19:21
+2	MySQL replication	MySQL replication allows you to replicate data from one server to another. It is useful for backup and scaling. FULLTEXT search works well with replication.	Мария	2026-12-20 03:19:21
+3	Optimizing MySQL queries	Query optimization is important for performance. Use indexes, EXPLAIN, and FULLTEXT search to speed up slow queries.	Пётр	2026-12-20 03:19:21
+4	InnoDB full-text search	InnoDB supports FULLTEXT indexes since MySQL 5.6. InnoDB full-text search is crash-safe and does not have the 50% threshold that MyISAM has.	Ольга	2026-12-20 03:19:21
+5	Boolean mode in MySQL	Boolean mode allows you to use operators like + (required), - (excluded), * (wildcard), and "..." (phrase) in FULLTEXT searches.	Алексей	2026-12-20 03:19:21
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	articles	NULL	ALL	NULL	NULL	NULL	NULL	5	20.00	Using where
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+articles	0	PRIMARY	1	id	A	5	NULL	NULL		BTREE			YES	NULL
+articles	1	ft_articles	1	title	NULL	5	NULL	NULL		FULLTEXT			YES	NULL
+articles	1	ft_articles	2	body	NULL	5	NULL	NULL		FULLTEXT			YES	NULL
+id	title	score
+2	MySQL replication	1.4656771421432495
+id	title
+1	MySQL FULLTEXT search
+3	Optimizing MySQL queries
+4	InnoDB full-text search
+5	Boolean mode in MySQL
+id	title
+4	InnoDB full-text search
+1	MySQL FULLTEXT search
+id	title
+3	Optimizing MySQL queries
+mysqldump: [Warning] Using a password on the command line interface can be insecure.
+my-mysql
+mysql_data
